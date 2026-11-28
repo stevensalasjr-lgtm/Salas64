@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-11-28T07:36:27.012661+00:00",
+  "updatedAt": "2026-11-28T16:24:05.223007+00:00",
   "dayTimezone": "America/Los_Angeles",
   "games": [
     {
@@ -47858,6 +47858,501 @@
         "awayScore": 63.9,
         "homeScore": 82.1,
         "awayProbability": 0.0697
+      }
+    },
+    {
+      "id": "401925100",
+      "season": 2027,
+      "startAt": "2026-11-30T17:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-11-30T17:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 12:00 PM EST",
+      "away": {
+        "espnId": "2903",
+        "team": "Southwestern Adventist",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2903.png",
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "357",
+        "team": "Texas A&M-Corpus Christi",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/357.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401920687",
+      "season": 2027,
+      "startAt": "2026-11-30T23:30:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-11-30T23:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 6:30 PM EST",
+      "away": {
+        "espnId": "2520",
+        "team": "Rider",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "41",
+        "team": "UConn",
+        "rank": 14,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "41",
+        "awayScore": 63.0,
+        "homeScore": 85.3,
+        "awayProbability": 0.0399
+      }
+    },
+    {
+      "id": "401911280",
+      "season": 2027,
+      "startAt": "2026-12-01T00:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 7:00 PM EST",
+      "away": {
+        "espnId": "2066",
+        "team": "Binghamton",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "161",
+        "team": "Fairleigh Dickinson",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2066",
+        "awayScore": 73.4,
+        "homeScore": 71.2,
+        "awayProbability": 0.5775
+      }
+    },
+    {
+      "id": "401921267",
+      "season": 2027,
+      "startAt": "2026-12-01T00:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 7:00 PM EST",
+      "away": {
+        "espnId": "173",
+        "team": "Hartwick",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/173.png",
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2352",
+        "team": "Loyola Maryland",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401925633",
+      "season": 2027,
+      "startAt": "2026-12-01T00:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 7:00 PM EST",
+      "away": {
+        "espnId": "3164",
+        "team": "Central Penn",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2154",
+        "team": "Coppin State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401926789",
+      "season": 2027,
+      "startAt": "2026-12-01T00:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 7:00 PM EST",
+      "away": {
+        "espnId": "50",
+        "team": "Florida A&M",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "338",
+        "team": "Kennesaw State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "338",
+        "awayScore": 69.8,
+        "homeScore": 87.0,
+        "awayProbability": 0.0787
+      }
+    },
+    {
+      "id": "401919034",
+      "season": 2027,
+      "startAt": "2026-12-01T00:30:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T00:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 7:30 PM EST",
+      "away": {
+        "espnId": "2546",
+        "team": "Southeast Missouri State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2724",
+        "team": "Wichita State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2724",
+        "awayScore": 72.1,
+        "homeScore": 87.3,
+        "awayProbability": 0.1024
+      }
+    },
+    {
+      "id": "401929596",
+      "season": 2027,
+      "startAt": "2026-12-01T00:30:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T00:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 7:30 PM EST",
+      "away": {
+        "espnId": "3134",
+        "team": "Champion Christian",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2377",
+        "team": "McNeese",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401919737",
+      "season": 2027,
+      "startAt": "2026-12-01T01:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 8:00 PM EST",
+      "away": {
+        "espnId": "2130",
+        "team": "Chicago State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "339",
+        "team": "Evansville",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/339.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "339",
+        "awayScore": 68.8,
+        "homeScore": 79.9,
+        "awayProbability": 0.1699
+      }
+    },
+    {
+      "id": "401921010",
+      "season": 2027,
+      "startAt": "2026-12-01T01:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 8:00 PM EST",
+      "away": {
+        "espnId": "596",
+        "team": "Peru State",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "140",
+        "team": "Kansas City",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401924954",
+      "season": 2027,
+      "startAt": "2026-12-01T01:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 8:00 PM EST",
+      "away": {
+        "espnId": "2710",
+        "team": "Western Illinois",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2277",
+        "team": "Houston Christian",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2277.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2277",
+        "awayScore": 70.7,
+        "homeScore": 81.2,
+        "awayProbability": 0.1836
+      }
+    },
+    {
+      "id": "401925881",
+      "season": 2027,
+      "startAt": "2026-12-01T01:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 8:00 PM EST",
+      "away": {
+        "espnId": "147",
+        "team": "Montana State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "233",
+        "team": "South Dakota",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "147",
+        "awayScore": 77.7,
+        "homeScore": 75.8,
+        "awayProbability": 0.5673
+      }
+    },
+    {
+      "id": "401927383",
+      "season": 2027,
+      "startAt": "2026-12-01T01:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 8:00 PM EST",
+      "away": {
+        "espnId": "265",
+        "team": "Washington State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "93",
+        "team": "Murray State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "93",
+        "awayScore": 75.7,
+        "homeScore": 85.1,
+        "awayProbability": 0.2056
+      }
+    },
+    {
+      "id": "401928625",
+      "season": 2027,
+      "startAt": "2026-12-01T01:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 8:00 PM EST",
+      "away": {
+        "espnId": "2815",
+        "team": "Lindenwood",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2623",
+        "team": "Missouri State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2623",
+        "awayScore": 67.4,
+        "homeScore": 78.0,
+        "awayProbability": 0.1812
+      }
+    },
+    {
+      "id": "401921735",
+      "season": 2027,
+      "startAt": "2026-12-01T02:00:00+00:00",
+      "day": "2026-11-30",
+      "lockAt": "2026-12-01T02:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, November 30th at 9:00 PM EST",
+      "away": {
+        "espnId": "149",
+        "team": "Montana",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "9",
+        "team": "Arizona State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "9",
+        "awayScore": 68.5,
+        "homeScore": 80.7,
+        "awayProbability": 0.1491
       }
     }
   ]
