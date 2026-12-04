@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-04T10:13:26.107148+00:00",
+  "updatedAt": "2026-12-04T19:24:35.658281+00:00",
   "dayTimezone": "America/Los_Angeles",
   "games": [
     {
@@ -57294,12 +57294,12 @@
     {
       "id": "401929279",
       "season": 2027,
-      "startAt": "2026-12-05T21:30:00+00:00",
+      "startAt": "2026-12-05T21:45:00+00:00",
       "day": "2026-12-05",
       "lockAt": "2026-12-05T21:30:00+00:00",
       "timeKnown": true,
       "state": "scheduled",
-      "statusLabel": "Sat, December 5th at 4:30 PM EST",
+      "statusLabel": "Sat, December 5th at 4:45 PM EST",
       "away": {
         "espnId": "218",
         "team": "Temple",
@@ -58227,12 +58227,12 @@
     {
       "id": "401929280",
       "season": 2027,
-      "startAt": "2026-12-06T00:00:00+00:00",
+      "startAt": "2026-12-06T00:30:00+00:00",
       "day": "2026-12-05",
       "lockAt": "2026-12-06T00:00:00+00:00",
       "timeKnown": true,
       "state": "scheduled",
-      "statusLabel": "Sat, December 5th at 7:00 PM EST",
+      "statusLabel": "Sat, December 5th at 7:30 PM EST",
       "away": {
         "espnId": "2603",
         "team": "Saint Joseph's",
@@ -58250,7 +58250,7 @@
         "score": "0"
       },
       "winnerId": null,
-      "neutral": true,
+      "neutral": false,
       "model": {
         "version": "efficiency-1",
         "winnerId": "222",
