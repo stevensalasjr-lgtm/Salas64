@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-19T04:57:42.681924+00:00",
+  "updatedAt": "2026-12-19T10:39:52.671760+00:00",
   "dayTimezone": "America/Los_Angeles",
   "games": [
     {
@@ -76191,15 +76191,15 @@
       "day": "2026-12-18",
       "lockAt": "2026-12-19T03:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "3:53 - 2nd Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "23",
         "team": "San Jos\u00e9 State",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
         "inDirectory": true,
-        "score": "49"
+        "score": "55"
       },
       "home": {
         "espnId": "24",
@@ -76207,9 +76207,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
         "inDirectory": true,
-        "score": "58"
+        "score": "61"
       },
-      "winnerId": null,
+      "winnerId": "24",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -76226,8 +76226,8 @@
       "day": "2026-12-18",
       "lockAt": "2026-12-19T03:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "End of 2nd Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "314",
         "team": "Iona",
@@ -76244,7 +76244,7 @@
         "inDirectory": true,
         "score": "83"
       },
-      "winnerId": null,
+      "winnerId": "2608",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -76261,15 +76261,15 @@
       "day": "2026-12-18",
       "lockAt": "2026-12-19T03:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "3:44 - 2nd Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "167",
         "team": "New Mexico",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
         "inDirectory": true,
-        "score": "62"
+        "score": "79"
       },
       "home": {
         "espnId": "300",
@@ -76277,9 +76277,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png",
         "inDirectory": true,
-        "score": "72"
+        "score": "88"
       },
-      "winnerId": null,
+      "winnerId": "300",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -76296,15 +76296,15 @@
       "day": "2026-12-18",
       "lockAt": "2026-12-19T04:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "Halftime",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2582",
         "team": "Southern",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
         "inDirectory": true,
-        "score": "41"
+        "score": "83"
       },
       "home": {
         "espnId": "279",
@@ -76312,9 +76312,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/279.png",
         "inDirectory": true,
-        "score": "41"
+        "score": "88"
       },
-      "winnerId": null,
+      "winnerId": "279",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -80667,6 +80667,2161 @@
         "homeScore": 72.4,
         "awayProbability": 0.5042
       }
+    },
+    {
+      "id": "401911060",
+      "season": 2027,
+      "startAt": "2026-12-21T16:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T16:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 11:00 AM EST",
+      "away": {
+        "espnId": "2660",
+        "team": "UMass Boston",
+        "rank": null,
+        "logo": "https://a.espncdn.com/guid/c40d41f6-d637-35ff-ba6e-89d3d13ca864/logos/default.png",
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "113",
+        "team": "Massachusetts",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401924996",
+      "season": 2027,
+      "startAt": "2026-12-21T17:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T17:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 12:00 PM EST",
+      "away": {
+        "espnId": "2443",
+        "team": "LSU New Orleans",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2916",
+        "team": "Incarnate Word",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401925715",
+      "season": 2027,
+      "startAt": "2026-12-21T17:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T17:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 12:00 PM EST",
+      "away": {
+        "espnId": "2648",
+        "team": "Toccoa Falls",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2737",
+        "team": "Winthrop",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401926185",
+      "season": 2027,
+      "startAt": "2026-12-21T17:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T17:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 12:00 PM EST",
+      "away": {
+        "espnId": "108942",
+        "team": "Carolina University",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2430",
+        "team": "UNC Greensboro",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2430.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401920970",
+      "season": 2027,
+      "startAt": "2026-12-21T18:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T18:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 1:00 PM EST",
+      "away": {
+        "espnId": "3077",
+        "team": "Kentucky Christian",
+        "rank": null,
+        "logo": "https://a.espncdn.com/guid/c11de85b-b595-36d5-adcd-7aa1d6b349ab/logos/default.png",
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2413",
+        "team": "Morehead State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401921726",
+      "season": 2027,
+      "startAt": "2026-12-21T18:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T18:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 1:00 PM EST",
+      "away": {
+        "espnId": "2908",
+        "team": "South Carolina Upstate",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2390",
+        "team": "Miami",
+        "rank": 10,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2390",
+        "awayScore": 60.2,
+        "homeScore": 89.5,
+        "awayProbability": 0.0151
+      }
+    },
+    {
+      "id": "401929363",
+      "season": 2027,
+      "startAt": "2026-12-21T18:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T18:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 1:00 PM EST",
+      "away": {
+        "espnId": "3166",
+        "team": "Arlington Baptist",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "250",
+        "team": "UT Arlington",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401929439",
+      "season": 2027,
+      "startAt": "2026-12-21T18:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T18:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 1:00 PM EST",
+      "away": {
+        "espnId": "2730",
+        "team": "William Carey",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2653",
+        "team": "Troy",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401919791",
+      "season": 2027,
+      "startAt": "2026-12-21T19:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T19:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 2:00 PM EST",
+      "away": {
+        "espnId": "2330",
+        "team": "Le Moyne",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "87",
+        "team": "Notre Dame",
+        "rank": 41,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "87",
+        "awayScore": 66.2,
+        "homeScore": 85.8,
+        "awayProbability": 0.0568
+      }
+    },
+    {
+      "id": "401920814",
+      "season": 2027,
+      "startAt": "2026-12-21T19:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T19:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 2:00 PM EST",
+      "away": {
+        "espnId": "2454",
+        "team": "North Florida",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2454.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "245",
+        "team": "Texas A&M",
+        "rank": 17,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "245",
+        "awayScore": 72.8,
+        "homeScore": 94.5,
+        "awayProbability": 0.0433
+      }
+    },
+    {
+      "id": "401921112",
+      "season": 2027,
+      "startAt": "2026-12-21T19:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T19:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 2:00 PM EST",
+      "away": {
+        "espnId": "130262",
+        "team": "IU Columbus",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "91",
+        "team": "Bellarmine",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/91.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401923310",
+      "season": 2027,
+      "startAt": "2026-12-21T19:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T19:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 2:00 PM EST",
+      "away": {
+        "espnId": "2771",
+        "team": "Merrimack",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "311",
+        "team": "Maine",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2771",
+        "awayScore": 68.4,
+        "homeScore": 67.3,
+        "awayProbability": 0.5394
+      }
+    },
+    {
+      "id": "401928392",
+      "season": 2027,
+      "startAt": "2026-12-21T19:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T19:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 2:00 PM EST",
+      "away": {
+        "espnId": "2026",
+        "team": "App State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2755",
+        "team": "Grambling",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2026",
+        "awayScore": 76.5,
+        "homeScore": 72.0,
+        "awayProbability": 0.6549
+      }
+    },
+    {
+      "id": "401932195",
+      "season": 2027,
+      "startAt": "2026-12-21T19:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T19:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 2:00 PM EST",
+      "away": {
+        "espnId": "3174",
+        "team": "Trinity College of Jacksonville",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2229",
+        "team": "Florida International",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401909757",
+      "season": 2027,
+      "startAt": "2026-12-21T20:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T20:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 3:00 PM EST",
+      "away": {
+        "espnId": "134253",
+        "team": "Ozarks (MO)",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "239",
+        "team": "Baylor",
+        "rank": 43,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401911343",
+      "season": 2027,
+      "startAt": "2026-12-21T20:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T20:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 3:00 PM EST",
+      "away": {
+        "espnId": "2198",
+        "team": "Eastern Kentucky",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2005",
+        "team": "Air Force",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2005",
+        "awayScore": 83.1,
+        "homeScore": 86.0,
+        "awayProbability": 0.4009
+      }
+    },
+    {
+      "id": "401919027",
+      "season": 2027,
+      "startAt": "2026-12-21T20:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T20:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 3:00 PM EST",
+      "away": {
+        "espnId": "2427",
+        "team": "UNC Asheville",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "5",
+        "team": "UAB",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "5",
+        "awayScore": 77.8,
+        "homeScore": 83.0,
+        "awayProbability": 0.3231
+      }
+    },
+    {
+      "id": "401921016",
+      "season": 2027,
+      "startAt": "2026-12-21T20:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T20:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 3:00 PM EST",
+      "away": {
+        "espnId": "2565",
+        "team": "SIU Edwardsville",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "140",
+        "team": "Kansas City",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "140",
+        "awayScore": 70.1,
+        "homeScore": 75.9,
+        "awayProbability": 0.304
+      }
+    },
+    {
+      "id": "401928628",
+      "season": 2027,
+      "startAt": "2026-12-21T20:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T20:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 3:00 PM EST",
+      "away": {
+        "espnId": "82",
+        "team": "UIC",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/82.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2623",
+        "team": "Missouri State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "82",
+        "awayScore": 69.3,
+        "homeScore": 67.7,
+        "awayProbability": 0.5543
+      }
+    },
+    {
+      "id": "401917677",
+      "season": 2027,
+      "startAt": "2026-12-21T21:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T21:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 4:00 PM EST",
+      "away": {
+        "espnId": "202",
+        "team": "Tulsa",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2539",
+        "team": "San Francisco",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2539.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": true,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "202",
+        "awayScore": 71.7,
+        "homeScore": 68.1,
+        "awayProbability": 0.6243
+      }
+    },
+    {
+      "id": "401918985",
+      "season": 2027,
+      "startAt": "2026-12-21T21:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T21:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 4:00 PM EST",
+      "away": {
+        "espnId": "3229",
+        "team": "Virginia Lynchburg",
+        "rank": null,
+        "logo": "https://a.espncdn.com/guid/8f1a710b-059e-e163-011f-4accd52cd3dc/logos/default.png",
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "151",
+        "team": "East Carolina",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401925735",
+      "season": 2027,
+      "startAt": "2026-12-21T21:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T21:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 4:00 PM EST",
+      "away": {
+        "espnId": "2174",
+        "team": "Detroit Mercy",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2174.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "130",
+        "team": "Michigan",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "130",
+        "awayScore": 69.2,
+        "homeScore": 92.6,
+        "awayProbability": 0.0344
+      }
+    },
+    {
+      "id": "401921829",
+      "season": 2027,
+      "startAt": "2026-12-21T22:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T22:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 5:00 PM EST",
+      "away": {
+        "espnId": "270",
+        "team": "Milwaukee",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "238",
+        "team": "Vanderbilt",
+        "rank": 3,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "238",
+        "awayScore": 60.6,
+        "homeScore": 87.2,
+        "awayProbability": 0.022
+      }
+    },
+    {
+      "id": "401929051",
+      "season": 2027,
+      "startAt": "2026-12-21T22:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T22:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 5:00 PM EST",
+      "away": {
+        "espnId": "3107",
+        "team": "East West",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2710",
+        "team": "Western Illinois",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401917583",
+      "season": 2027,
+      "startAt": "2026-12-21T22:30:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T22:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 5:30 PM EST",
+      "away": {
+        "espnId": "2541",
+        "team": "Santa Clara",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "68",
+        "team": "Boise State",
+        "rank": 61,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": true,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "68",
+        "awayScore": 80.5,
+        "homeScore": 83.9,
+        "awayProbability": 0.3819
+      }
+    },
+    {
+      "id": "401909781",
+      "season": 2027,
+      "startAt": "2026-12-21T23:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T23:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 6:00 PM EST",
+      "away": {
+        "espnId": "2464",
+        "team": "Northern Arizona",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "66",
+        "team": "Iowa State",
+        "rank": 31,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "66",
+        "awayScore": 65.9,
+        "homeScore": 84.1,
+        "awayProbability": 0.0689
+      }
+    },
+    {
+      "id": "401920347",
+      "season": 2027,
+      "startAt": "2026-12-21T23:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T23:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 6:00 PM EST",
+      "away": {
+        "espnId": "2856",
+        "team": "California Baptist",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2509",
+        "team": "Purdue",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2509",
+        "awayScore": 64.6,
+        "homeScore": 80.1,
+        "awayProbability": 0.0983
+      }
+    },
+    {
+      "id": "401920408",
+      "season": 2027,
+      "startAt": "2026-12-21T23:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T23:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 6:00 PM EST",
+      "away": {
+        "espnId": "2678",
+        "team": "VMI",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2678.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "259",
+        "team": "Virginia Tech",
+        "rank": 44,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "259",
+        "awayScore": 66.1,
+        "homeScore": 80.7,
+        "awayProbability": 0.1102
+      }
+    },
+    {
+      "id": "401911216",
+      "season": 2027,
+      "startAt": "2026-12-21T23:30:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T23:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 6:30 PM EST",
+      "away": {
+        "espnId": "328",
+        "team": "Utah State",
+        "rank": 18,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "45",
+        "team": "George Washington",
+        "rank": 42,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": true,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "328",
+        "awayScore": 82.8,
+        "homeScore": 74.3,
+        "awayProbability": 0.771
+      }
+    },
+    {
+      "id": "401920950",
+      "season": 2027,
+      "startAt": "2026-12-21T23:30:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-21T23:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 6:30 PM EST",
+      "away": {
+        "espnId": "126822",
+        "team": "Grace Christian",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2199",
+        "team": "Eastern Michigan",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401906767",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "333",
+        "team": "Alabama",
+        "rank": 52,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2294",
+        "team": "Iowa",
+        "rank": 45,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": true,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2294",
+        "awayScore": 76.1,
+        "homeScore": 77.3,
+        "awayProbability": 0.4554
+      }
+    },
+    {
+      "id": "401906777",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "50",
+        "team": "Florida A&M",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "57",
+        "team": "Florida",
+        "rank": 22,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "57",
+        "awayScore": 56.0,
+        "homeScore": 86.9,
+        "awayProbability": 0.012
+      }
+    },
+    {
+      "id": "401909692",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2641",
+        "team": "Texas Tech",
+        "rank": 19,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "150",
+        "team": "Duke",
+        "rank": 13,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": true,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "150",
+        "awayScore": 67.3,
+        "homeScore": 67.7,
+        "awayProbability": 0.4872
+      }
+    },
+    {
+      "id": "401909715",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "325",
+        "team": "Cleveland State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "221",
+        "team": "Pittsburgh",
+        "rank": 23,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "221",
+        "awayScore": 65.4,
+        "homeScore": 86.7,
+        "awayProbability": 0.046
+      }
+    },
+    {
+      "id": "401911247",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "322",
+        "team": "Lafayette",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "257",
+        "team": "Richmond",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "257",
+        "awayScore": 69.9,
+        "homeScore": 77.8,
+        "awayProbability": 0.2461
+      }
+    },
+    {
+      "id": "401917910",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2511",
+        "team": "Queens University",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2511.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2698",
+        "team": "West Georgia",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2511",
+        "awayScore": 85.8,
+        "homeScore": 82.8,
+        "awayProbability": 0.6049
+      }
+    },
+    {
+      "id": "401917974",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2000",
+        "team": "Abilene Christian",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "526",
+        "team": "Florida Gulf Coast",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "526",
+        "awayScore": 77.1,
+        "homeScore": 82.0,
+        "awayProbability": 0.33
+      }
+    },
+    {
+      "id": "401919038",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "55",
+        "team": "Jacksonville State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2724",
+        "team": "Wichita State",
+        "rank": 40,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2724",
+        "awayScore": 68.4,
+        "homeScore": 83.4,
+        "awayProbability": 0.1051
+      }
+    },
+    {
+      "id": "401920420",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2352",
+        "team": "Loyola Maryland",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2272",
+        "team": "High Point",
+        "rank": 29,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2272",
+        "awayScore": 59.5,
+        "homeScore": 81.8,
+        "awayProbability": 0.0398
+      }
+    },
+    {
+      "id": "401921771",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2569",
+        "team": "South Carolina State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "277",
+        "team": "West Virginia",
+        "rank": 5,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "277",
+        "awayScore": 59.7,
+        "homeScore": 84.6,
+        "awayProbability": 0.0277
+      }
+    },
+    {
+      "id": "401922244",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2627",
+        "team": "Tarleton State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "56",
+        "team": "Stetson",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2627",
+        "awayScore": 78.8,
+        "homeScore": 75.6,
+        "awayProbability": 0.6103
+      }
+    },
+    {
+      "id": "401922257",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2697",
+        "team": "West Florida",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2453",
+        "team": "North Alabama",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2453",
+        "awayScore": 77.2,
+        "homeScore": 82.1,
+        "awayProbability": 0.3313
+      }
+    },
+    {
+      "id": "401922518",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "71",
+        "team": "Bradley",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2460",
+        "team": "Northern Iowa",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2460",
+        "awayScore": 69.8,
+        "homeScore": 74.7,
+        "awayProbability": 0.3347
+      }
+    },
+    {
+      "id": "401924725",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "172",
+        "team": "Cornell",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2405",
+        "team": "Monmouth",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "172",
+        "awayScore": 78.0,
+        "homeScore": 74.5,
+        "awayProbability": 0.6212
+      }
+    },
+    {
+      "id": "401924863",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2514",
+        "team": "Quinnipiac",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2492",
+        "team": "Pepperdine",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2492.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2492",
+        "awayScore": 71.9,
+        "homeScore": 81.9,
+        "awayProbability": 0.1942
+      }
+    },
+    {
+      "id": "401924943",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2083",
+        "team": "Bucknell",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2275",
+        "team": "Hofstra",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2275.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2275",
+        "awayScore": 67.2,
+        "homeScore": 73.8,
+        "awayProbability": 0.2796
+      }
+    },
+    {
+      "id": "401926791",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "2890",
+        "team": "Reinhardt",
+        "rank": null,
+        "logo": "https://a.espncdn.com/guid/68619089-939f-1b03-dae7-fcb04d8bcadc/logos/default.png",
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "338",
+        "team": "Kennesaw State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401932058",
+      "season": 2027,
+      "startAt": "2026-12-22T00:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:00 PM EST",
+      "away": {
+        "espnId": "-2",
+        "team": "TBD",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "-1",
+        "team": "TBD",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": true,
+      "model": null
+    },
+    {
+      "id": "401920823",
+      "season": 2027,
+      "startAt": "2026-12-22T00:30:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:30 PM EST",
+      "away": {
+        "espnId": "2545",
+        "team": "SE Louisiana",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2466",
+        "team": "Northwestern State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2466",
+        "awayScore": 70.4,
+        "homeScore": 77.1,
+        "awayProbability": 0.2755
+      }
+    },
+    {
+      "id": "401920987",
+      "season": 2027,
+      "startAt": "2026-12-22T00:30:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:30 PM EST",
+      "away": {
+        "espnId": "2377",
+        "team": "McNeese",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2837",
+        "team": "East Texas A&M",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2377",
+        "awayScore": 80.5,
+        "homeScore": 75.3,
+        "awayProbability": 0.6761
+      }
+    },
+    {
+      "id": "401925018",
+      "season": 2027,
+      "startAt": "2026-12-22T00:30:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T00:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 7:30 PM EST",
+      "away": {
+        "espnId": "2320",
+        "team": "Lamar",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "292",
+        "team": "UT Rio Grande Valley",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2320",
+        "awayScore": 82.1,
+        "homeScore": 80.8,
+        "awayProbability": 0.5485
+      }
+    },
+    {
+      "id": "401906874",
+      "season": 2027,
+      "startAt": "2026-12-22T01:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "away": {
+        "espnId": "2504",
+        "team": "Prairie View A&M",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "251",
+        "team": "Texas",
+        "rank": 4,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "251",
+        "awayScore": 62.8,
+        "homeScore": 88.8,
+        "awayProbability": 0.0237
+      }
+    },
+    {
+      "id": "401909805",
+      "season": 2027,
+      "startAt": "2026-12-22T01:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "away": {
+        "espnId": "2815",
+        "team": "Lindenwood",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2306",
+        "team": "Kansas State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2306",
+        "awayScore": 67.1,
+        "homeScore": 77.3,
+        "awayProbability": 0.1894
+      }
+    },
+    {
+      "id": "401913103",
+      "season": 2027,
+      "startAt": "2026-12-22T01:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "away": {
+        "espnId": "2643",
+        "team": "The Citadel",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2643.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "153",
+        "team": "North Carolina",
+        "rank": 63,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "153",
+        "awayScore": 68.0,
+        "homeScore": 84.1,
+        "awayProbability": 0.0915
+      }
+    },
+    {
+      "id": "401917958",
+      "season": 2027,
+      "startAt": "2026-12-22T01:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "away": {
+        "espnId": "288",
+        "team": "Lipscomb",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/288.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2046",
+        "team": "Austin Peay",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2046",
+        "awayScore": 72.7,
+        "homeScore": 77.2,
+        "awayProbability": 0.3445
+      }
+    },
+    {
+      "id": "401920438",
+      "season": 2027,
+      "startAt": "2026-12-22T01:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "away": {
+        "espnId": "130183",
+        "team": "Justice",
+        "rank": null,
+        "logo": "https://a.espncdn.com/guid/593f7eb2-a40e-34c5-9f07-a4e8d4da61b7/logos/default.png",
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "3084",
+        "team": "Utah Valley",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3084.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401925093",
+      "season": 2027,
+      "startAt": "2026-12-22T01:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "away": {
+        "espnId": "2617",
+        "team": "Stephen F. Austin",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "357",
+        "team": "Texas A&M-Corpus Christi",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/357.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2617",
+        "awayScore": 77.2,
+        "homeScore": 76.9,
+        "awayProbability": 0.5098
+      }
+    },
+    {
+      "id": "401928810",
+      "season": 2027,
+      "startAt": "2026-12-22T01:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "away": {
+        "espnId": "2739",
+        "team": "Green Bay",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2571",
+        "team": "South Dakota State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2571",
+        "awayScore": 68.2,
+        "homeScore": 74.1,
+        "awayProbability": 0.3017
+      }
+    },
+    {
+      "id": "401929194",
+      "season": 2027,
+      "startAt": "2026-12-22T01:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "away": {
+        "espnId": "167",
+        "team": "New Mexico",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "204",
+        "team": "Oregon State",
+        "rank": 37,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": true,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "204",
+        "awayScore": 80.7,
+        "homeScore": 82.9,
+        "awayProbability": 0.4244
+      }
+    },
+    {
+      "id": "401929291",
+      "season": 2027,
+      "startAt": "2026-12-22T01:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "away": {
+        "espnId": "134850",
+        "team": "Wright State-Lake",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "88",
+        "team": "Southern Indiana",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401942284",
+      "season": 2027,
+      "startAt": "2026-12-22T01:30:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T01:30:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 8:30 PM EST",
+      "away": {
+        "espnId": "131646",
+        "team": "Nelson American Indian",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "166",
+        "team": "New Mexico State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401909748",
+      "season": 2027,
+      "startAt": "2026-12-22T02:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T02:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 9:00 PM EST",
+      "away": {
+        "espnId": "2459",
+        "team": "Northern Illinois",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "12",
+        "team": "Arizona",
+        "rank": 14,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "12",
+        "awayScore": 73.3,
+        "homeScore": 87.7,
+        "awayProbability": 0.1122
+      }
+    },
+    {
+      "id": "401922036",
+      "season": 2027,
+      "startAt": "2026-12-22T02:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T02:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 9:00 PM EST",
+      "away": {
+        "espnId": "531",
+        "team": "Providence (MT)",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "149",
+        "team": "Montana",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
+      "id": "401922517",
+      "season": 2027,
+      "startAt": "2026-12-22T02:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T02:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 9:00 PM EST",
+      "away": {
+        "espnId": "2057",
+        "team": "Belmont",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "2287",
+        "team": "Illinois State",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": {
+        "version": "efficiency-1",
+        "winnerId": "2287",
+        "awayScore": 70.4,
+        "homeScore": 75.9,
+        "awayProbability": 0.3132
+      }
+    },
+    {
+      "id": "401932059",
+      "season": 2027,
+      "startAt": "2026-12-22T02:00:00+00:00",
+      "day": "2026-12-21",
+      "lockAt": "2026-12-22T02:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 21st at 9:00 PM EST",
+      "away": {
+        "espnId": "-2",
+        "team": "TBD",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "-1",
+        "team": "TBD",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": true,
+      "model": null
     }
   ]
 }
