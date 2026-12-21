@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-21T01:31:12.244908+00:00",
+  "updatedAt": "2026-12-21T07:49:13.196947+00:00",
   "dayTimezone": "America/Los_Angeles",
   "games": [
     {
@@ -80465,15 +80465,15 @@
       "day": "2026-12-20",
       "lockAt": "2026-12-21T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "10:49 - 2nd Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "301",
         "team": "San Diego",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
         "inDirectory": true,
-        "score": "50"
+        "score": "59"
       },
       "home": {
         "espnId": "9",
@@ -80481,9 +80481,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
         "inDirectory": true,
-        "score": "59"
+        "score": "78"
       },
-      "winnerId": null,
+      "winnerId": "9",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -80535,15 +80535,15 @@
       "day": "2026-12-20",
       "lockAt": "2026-12-21T00:30:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "2:32 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "356",
         "team": "Illinois",
         "rank": 1,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
         "inDirectory": true,
-        "score": "50"
+        "score": "103"
       },
       "home": {
         "espnId": "142",
@@ -80551,9 +80551,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
         "inDirectory": true,
-        "score": "39"
+        "score": "91"
       },
-      "winnerId": null,
+      "winnerId": "356",
       "neutral": true,
       "model": {
         "version": "efficiency-1",
@@ -80570,15 +80570,15 @@
       "day": "2026-12-20",
       "lockAt": "2026-12-21T01:30:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Sun, December 20th at 8:30 PM EST",
+      "state": "final",
+      "statusLabel": "Final/OT",
       "away": {
         "espnId": "2440",
         "team": "Nevada",
         "rank": 51,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "89"
       },
       "home": {
         "espnId": "2350",
@@ -80586,9 +80586,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "86"
       },
-      "winnerId": null,
+      "winnerId": "2440",
       "neutral": true,
       "model": {
         "version": "efficiency-1",
@@ -80601,19 +80601,19 @@
     {
       "id": "401930158",
       "season": 2027,
-      "startAt": "2026-12-21T02:00:00+00:00",
+      "startAt": "2026-12-21T02:30:00+00:00",
       "day": "2026-12-20",
       "lockAt": "2026-12-21T02:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Sun, December 20th at 9:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "47",
         "team": "Howard",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "67"
       },
       "home": {
         "espnId": "2638",
@@ -80621,9 +80621,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "80"
       },
-      "winnerId": null,
+      "winnerId": "2638",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -80640,15 +80640,15 @@
       "day": "2026-12-20",
       "lockAt": "2026-12-21T03:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Sun, December 20th at 10:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "300",
         "team": "UC Irvine",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "72"
       },
       "home": {
         "espnId": "62",
@@ -80656,9 +80656,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "70"
       },
-      "winnerId": null,
+      "winnerId": "300",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
