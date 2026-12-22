@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-22T00:24:37.246317+00:00",
+  "updatedAt": "2026-12-22T06:59:21.034143+00:00",
   "dayTimezone": "America/Los_Angeles",
   "games": [
     {
@@ -81478,15 +81478,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-21T23:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "15:21 - 2nd Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2464",
         "team": "Northern Arizona",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
         "inDirectory": true,
-        "score": "26"
+        "score": "52"
       },
       "home": {
         "espnId": "66",
@@ -81494,9 +81494,9 @@
         "rank": 32,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
         "inDirectory": true,
-        "score": "44"
+        "score": "75"
       },
-      "winnerId": null,
+      "winnerId": "66",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81513,15 +81513,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-21T23:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "13:45 - 2nd Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2856",
         "team": "California Baptist",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
         "inDirectory": true,
-        "score": "46"
+        "score": "70"
       },
       "home": {
         "espnId": "2509",
@@ -81529,9 +81529,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
         "inDirectory": true,
-        "score": "67"
+        "score": "108"
       },
-      "winnerId": null,
+      "winnerId": "2509",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81548,15 +81548,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-21T23:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "14:12 - 2nd Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2678",
         "team": "VMI",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2678.png",
         "inDirectory": true,
-        "score": "30"
+        "score": "54"
       },
       "home": {
         "espnId": "259",
@@ -81564,9 +81564,9 @@
         "rank": 44,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
         "inDirectory": true,
-        "score": "47"
+        "score": "77"
       },
-      "winnerId": null,
+      "winnerId": "259",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81618,15 +81618,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-21T23:30:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "Halftime",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "126822",
         "team": "Grace Christian",
         "rank": null,
         "logo": null,
         "inDirectory": false,
-        "score": "20"
+        "score": "34"
       },
       "home": {
         "espnId": "2199",
@@ -81634,9 +81634,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png",
         "inDirectory": true,
-        "score": "46"
+        "score": "101"
       },
-      "winnerId": null,
+      "winnerId": "2199",
       "neutral": false,
       "model": null
     },
@@ -81647,15 +81647,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "10:08 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "333",
         "team": "Alabama",
         "rank": 55,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
         "inDirectory": true,
-        "score": "16"
+        "score": "69"
       },
       "home": {
         "espnId": "2294",
@@ -81663,9 +81663,9 @@
         "rank": 51,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
         "inDirectory": true,
-        "score": "21"
+        "score": "76"
       },
-      "winnerId": null,
+      "winnerId": "2294",
       "neutral": true,
       "model": {
         "version": "efficiency-1",
@@ -81682,15 +81682,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "7:54 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "50",
         "team": "Florida A&M",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
         "inDirectory": true,
-        "score": "11"
+        "score": "48"
       },
       "home": {
         "espnId": "57",
@@ -81698,9 +81698,9 @@
         "rank": 28,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
         "inDirectory": true,
-        "score": "35"
+        "score": "109"
       },
-      "winnerId": null,
+      "winnerId": "57",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81752,15 +81752,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "11:12 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "325",
         "team": "Cleveland State",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
         "inDirectory": true,
-        "score": "11"
+        "score": "49"
       },
       "home": {
         "espnId": "221",
@@ -81768,9 +81768,9 @@
         "rank": 31,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
         "inDirectory": true,
-        "score": "14"
+        "score": "92"
       },
-      "winnerId": null,
+      "winnerId": "221",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81787,15 +81787,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "9:41 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "322",
         "team": "Lafayette",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
         "inDirectory": true,
-        "score": "12"
+        "score": "76"
       },
       "home": {
         "espnId": "257",
@@ -81803,9 +81803,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png",
         "inDirectory": true,
-        "score": "28"
+        "score": "100"
       },
-      "winnerId": null,
+      "winnerId": "257",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81822,15 +81822,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "10:33 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2511",
         "team": "Queens University",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2511.png",
         "inDirectory": true,
-        "score": "21"
+        "score": "92"
       },
       "home": {
         "espnId": "2698",
@@ -81838,9 +81838,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
         "inDirectory": true,
-        "score": "17"
+        "score": "98"
       },
-      "winnerId": null,
+      "winnerId": "2698",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81857,15 +81857,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "10:35 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2000",
         "team": "Abilene Christian",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
         "inDirectory": true,
-        "score": "12"
+        "score": "74"
       },
       "home": {
         "espnId": "526",
@@ -81873,9 +81873,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png",
         "inDirectory": true,
-        "score": "14"
+        "score": "66"
       },
-      "winnerId": null,
+      "winnerId": "2000",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81892,15 +81892,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "9:18 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "55",
         "team": "Jacksonville State",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
         "inDirectory": true,
-        "score": "16"
+        "score": "80"
       },
       "home": {
         "espnId": "2724",
@@ -81908,9 +81908,9 @@
         "rank": 34,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
         "inDirectory": true,
-        "score": "16"
+        "score": "79"
       },
-      "winnerId": null,
+      "winnerId": "55",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81927,15 +81927,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "10:11 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2352",
         "team": "Loyola Maryland",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
         "inDirectory": true,
-        "score": "9"
+        "score": "66"
       },
       "home": {
         "espnId": "2272",
@@ -81943,9 +81943,9 @@
         "rank": 49,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
         "inDirectory": true,
-        "score": "23"
+        "score": "88"
       },
-      "winnerId": null,
+      "winnerId": "2272",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81962,15 +81962,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "11:57 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2569",
         "team": "South Carolina State",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2569.png",
         "inDirectory": true,
-        "score": "13"
+        "score": "64"
       },
       "home": {
         "espnId": "277",
@@ -81978,9 +81978,9 @@
         "rank": 6,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
         "inDirectory": true,
-        "score": "13"
+        "score": "89"
       },
-      "winnerId": null,
+      "winnerId": "277",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -81997,15 +81997,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "7:42 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2627",
         "team": "Tarleton State",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png",
         "inDirectory": true,
-        "score": "24"
+        "score": "83"
       },
       "home": {
         "espnId": "56",
@@ -82013,9 +82013,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
         "inDirectory": true,
-        "score": "12"
+        "score": "76"
       },
-      "winnerId": null,
+      "winnerId": "2627",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82032,15 +82032,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "11:29 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2697",
         "team": "West Florida",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
         "inDirectory": true,
-        "score": "12"
+        "score": "77"
       },
       "home": {
         "espnId": "2453",
@@ -82048,9 +82048,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
         "inDirectory": true,
-        "score": "10"
+        "score": "87"
       },
-      "winnerId": null,
+      "winnerId": "2453",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82067,15 +82067,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "10:37 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "71",
         "team": "Bradley",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/71.png",
         "inDirectory": true,
-        "score": "16"
+        "score": "66"
       },
       "home": {
         "espnId": "2460",
@@ -82083,9 +82083,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png",
         "inDirectory": true,
-        "score": "16"
+        "score": "69"
       },
-      "winnerId": null,
+      "winnerId": "2460",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82102,15 +82102,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "10:38 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "172",
         "team": "Cornell",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
         "inDirectory": true,
-        "score": "15"
+        "score": "66"
       },
       "home": {
         "espnId": "2405",
@@ -82118,9 +82118,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
         "inDirectory": true,
-        "score": "15"
+        "score": "70"
       },
-      "winnerId": null,
+      "winnerId": "2405",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82137,15 +82137,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "11:47 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2514",
         "team": "Quinnipiac",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
         "inDirectory": true,
-        "score": "10"
+        "score": "63"
       },
       "home": {
         "espnId": "2492",
@@ -82153,9 +82153,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2492.png",
         "inDirectory": true,
-        "score": "18"
+        "score": "88"
       },
-      "winnerId": null,
+      "winnerId": "2492",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82172,15 +82172,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "10:17 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2083",
         "team": "Bucknell",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
         "inDirectory": true,
-        "score": "13"
+        "score": "72"
       },
       "home": {
         "espnId": "2275",
@@ -82188,9 +82188,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2275.png",
         "inDirectory": true,
-        "score": "13"
+        "score": "68"
       },
-      "winnerId": null,
+      "winnerId": "2083",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82207,15 +82207,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "8:02 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2890",
         "team": "Reinhardt",
         "rank": null,
         "logo": "https://a.espncdn.com/guid/68619089-939f-1b03-dae7-fcb04d8bcadc/logos/default.png",
         "inDirectory": false,
-        "score": "12"
+        "score": "50"
       },
       "home": {
         "espnId": "338",
@@ -82223,9 +82223,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
         "inDirectory": true,
-        "score": "46"
+        "score": "118"
       },
-      "winnerId": null,
+      "winnerId": "338",
       "neutral": false,
       "model": null
     },
@@ -82265,15 +82265,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:30:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 7:30 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2545",
         "team": "SE Louisiana",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "55"
       },
       "home": {
         "espnId": "2466",
@@ -82281,9 +82281,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "81"
       },
-      "winnerId": null,
+      "winnerId": "2466",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82300,15 +82300,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:30:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 7:30 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2377",
         "team": "McNeese",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "78"
       },
       "home": {
         "espnId": "2837",
@@ -82316,9 +82316,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "69"
       },
-      "winnerId": null,
+      "winnerId": "2377",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82335,15 +82335,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T00:30:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 7:30 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2320",
         "team": "Lamar",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "72"
       },
       "home": {
         "espnId": "292",
@@ -82351,9 +82351,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "70"
       },
-      "winnerId": null,
+      "winnerId": "2320",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82370,15 +82370,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2504",
         "team": "Prairie View A&M",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "55"
       },
       "home": {
         "espnId": "251",
@@ -82386,9 +82386,9 @@
         "rank": 9,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "117"
       },
-      "winnerId": null,
+      "winnerId": "251",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82405,15 +82405,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2815",
         "team": "Lindenwood",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "62"
       },
       "home": {
         "espnId": "2306",
@@ -82421,9 +82421,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "89"
       },
-      "winnerId": null,
+      "winnerId": "2306",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82440,15 +82440,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2643",
         "team": "The Citadel",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2643.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "54"
       },
       "home": {
         "espnId": "153",
@@ -82456,9 +82456,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "85"
       },
-      "winnerId": null,
+      "winnerId": "153",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82475,15 +82475,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "288",
         "team": "Lipscomb",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/288.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "78"
       },
       "home": {
         "espnId": "2046",
@@ -82491,9 +82491,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "86"
       },
-      "winnerId": null,
+      "winnerId": "2046",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82510,15 +82510,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "130183",
         "team": "Justice",
         "rank": null,
         "logo": "https://a.espncdn.com/guid/593f7eb2-a40e-34c5-9f07-a4e8d4da61b7/logos/default.png",
         "inDirectory": false,
-        "score": "0"
+        "score": "52"
       },
       "home": {
         "espnId": "3084",
@@ -82526,9 +82526,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3084.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "101"
       },
-      "winnerId": null,
+      "winnerId": "3084",
       "neutral": false,
       "model": null
     },
@@ -82539,15 +82539,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2617",
         "team": "Stephen F. Austin",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "78"
       },
       "home": {
         "espnId": "357",
@@ -82555,9 +82555,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/357.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "81"
       },
-      "winnerId": null,
+      "winnerId": "357",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82574,15 +82574,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2739",
         "team": "Green Bay",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "76"
       },
       "home": {
         "espnId": "2571",
@@ -82590,9 +82590,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "77"
       },
-      "winnerId": null,
+      "winnerId": "2571",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82609,15 +82609,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "167",
         "team": "New Mexico",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "83"
       },
       "home": {
         "espnId": "204",
@@ -82625,9 +82625,9 @@
         "rank": 35,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "79"
       },
-      "winnerId": null,
+      "winnerId": "167",
       "neutral": true,
       "model": {
         "version": "efficiency-1",
@@ -82644,15 +82644,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "134850",
         "team": "Wright State-Lake",
         "rank": null,
         "logo": null,
         "inDirectory": false,
-        "score": "0"
+        "score": "62"
       },
       "home": {
         "espnId": "88",
@@ -82660,9 +82660,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "107"
       },
-      "winnerId": null,
+      "winnerId": "88",
       "neutral": false,
       "model": null
     },
@@ -82673,15 +82673,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T01:30:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 8:30 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "131646",
         "team": "Nelson American Indian",
         "rank": null,
         "logo": null,
         "inDirectory": false,
-        "score": "0"
+        "score": "56"
       },
       "home": {
         "espnId": "166",
@@ -82689,9 +82689,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "121"
       },
-      "winnerId": null,
+      "winnerId": "166",
       "neutral": false,
       "model": null
     },
@@ -82702,15 +82702,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T02:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 9:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2459",
         "team": "Northern Illinois",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "60"
       },
       "home": {
         "espnId": "12",
@@ -82718,9 +82718,9 @@
         "rank": 18,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "91"
       },
-      "winnerId": null,
+      "winnerId": "12",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -82737,15 +82737,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T02:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 9:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "531",
         "team": "Providence (MT)",
         "rank": null,
         "logo": null,
         "inDirectory": false,
-        "score": "0"
+        "score": "52"
       },
       "home": {
         "espnId": "149",
@@ -82753,9 +82753,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "97"
       },
-      "winnerId": null,
+      "winnerId": "149",
       "neutral": false,
       "model": null
     },
@@ -82766,15 +82766,15 @@
       "day": "2026-12-21",
       "lockAt": "2026-12-22T02:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 21st at 9:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2057",
         "team": "Belmont",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "67"
       },
       "home": {
         "espnId": "2287",
@@ -82782,9 +82782,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "75"
       },
-      "winnerId": null,
+      "winnerId": "2287",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
