@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-24T01:49:20.710156+00:00",
+  "updatedAt": "2026-12-24T08:43:29.507612+00:00",
   "dayTimezone": "America/Los_Angeles",
   "games": [
     {
@@ -86007,8 +86007,8 @@
       "day": "2026-12-23",
       "lockAt": "2026-12-24T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "1:13 - 2nd Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2545",
         "team": "SE Louisiana",
@@ -86023,9 +86023,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
         "inDirectory": true,
-        "score": "69"
+        "score": "71"
       },
-      "winnerId": null,
+      "winnerId": "2168",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -86042,15 +86042,15 @@
       "day": "2026-12-23",
       "lockAt": "2026-12-24T00:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "2:22 - 2nd Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2706",
         "team": "WVU Tech",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2706.png",
         "inDirectory": false,
-        "score": "52"
+        "score": "60"
       },
       "home": {
         "espnId": "276",
@@ -86058,9 +86058,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
         "inDirectory": true,
-        "score": "99"
+        "score": "105"
       },
-      "winnerId": null,
+      "winnerId": "276",
       "neutral": false,
       "model": null
     },
@@ -86071,15 +86071,15 @@
       "day": "2026-12-23",
       "lockAt": "2026-12-24T01:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "3:26 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "2599",
         "team": "St. John's",
         "rank": 18,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
         "inDirectory": true,
-        "score": "35"
+        "score": "75"
       },
       "home": {
         "espnId": "2550",
@@ -86087,9 +86087,9 @@
         "rank": 43,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
         "inDirectory": true,
-        "score": "23"
+        "score": "68"
       },
-      "winnerId": null,
+      "winnerId": "2599",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
@@ -86106,15 +86106,15 @@
       "day": "2026-12-23",
       "lockAt": "2026-12-24T01:00:00+00:00",
       "timeKnown": true,
-      "state": "in-progress",
-      "statusLabel": "1:40 - 1st Half",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "70",
         "team": "Idaho",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
         "inDirectory": true,
-        "score": "28"
+        "score": "60"
       },
       "home": {
         "espnId": "9",
@@ -86122,9 +86122,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
         "inDirectory": true,
-        "score": "26"
+        "score": "72"
       },
-      "winnerId": null,
+      "winnerId": "9",
       "neutral": false,
       "model": {
         "version": "efficiency-1",
