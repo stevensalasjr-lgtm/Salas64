@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-27T16:55:32.567535+00:00",
+  "updatedAt": "2026-12-27T21:23:50.879667+00:00",
   "dayTimezone": "America/Los_Angeles",
   "games": [
     {
@@ -86141,15 +86141,15 @@
       "day": "2026-12-27",
       "lockAt": "2026-12-27T19:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Sun, December 27th at 2:00 PM EST",
+      "state": "final",
+      "statusLabel": "Final",
       "away": {
         "espnId": "128438",
         "team": "Cleary University",
         "rank": null,
         "logo": "https://a.espncdn.com/guid/ad886e65-a9d3-39df-8582-59e796abdf30/logos/default.png",
         "inDirectory": false,
-        "score": "0"
+        "score": "77"
       },
       "home": {
         "espnId": "2184",
@@ -86157,9 +86157,9 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "100"
       },
-      "winnerId": null,
+      "winnerId": "2184",
       "neutral": false,
       "model": null
     },
@@ -86170,15 +86170,15 @@
       "day": "2026-12-27",
       "lockAt": "2026-12-27T20:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Sun, December 27th at 3:00 PM EST",
+      "state": "in-progress",
+      "statusLabel": "14:31 - 2nd Half",
       "away": {
         "espnId": "2880",
         "team": "Missouri Baptist",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2880.png",
         "inDirectory": false,
-        "score": "0"
+        "score": "40"
       },
       "home": {
         "espnId": "139",
@@ -86186,7 +86186,7 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "63"
       },
       "winnerId": null,
       "neutral": false,
@@ -86199,15 +86199,15 @@
       "day": "2026-12-27",
       "lockAt": "2026-12-27T20:30:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Sun, December 27th at 3:30 PM EST",
+      "state": "in-progress",
+      "statusLabel": "Halftime",
       "away": {
         "espnId": "3158",
         "team": "Our Lady of the Lake",
         "rank": null,
         "logo": null,
         "inDirectory": false,
-        "score": "0"
+        "score": "37"
       },
       "home": {
         "espnId": "2534",
@@ -86215,7 +86215,7 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "51"
       },
       "winnerId": null,
       "neutral": false,
@@ -86228,15 +86228,15 @@
       "day": "2026-12-27",
       "lockAt": "2026-12-27T21:00:00+00:00",
       "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Sun, December 27th at 4:00 PM EST",
+      "state": "in-progress",
+      "statusLabel": "10:02 - 1st Half",
       "away": {
         "espnId": "14632",
         "team": "McDaniel",
         "rank": null,
         "logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png",
         "inDirectory": false,
-        "score": "0"
+        "score": "10"
       },
       "home": {
         "espnId": "2244",
@@ -86244,7 +86244,7 @@
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
         "inDirectory": true,
-        "score": "0"
+        "score": "24"
       },
       "winnerId": null,
       "neutral": false,
