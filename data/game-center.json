@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updatedAt": "2026-12-27T10:04:29.643691+00:00",
+  "updatedAt": "2026-12-27T16:55:32.567535+00:00",
   "dayTimezone": "America/Los_Angeles",
   "games": [
     {
@@ -86878,6 +86878,35 @@
       "model": null
     },
     {
+      "id": "401930569",
+      "season": 2027,
+      "startAt": "2026-12-29T00:00:00+00:00",
+      "day": "2026-12-28",
+      "lockAt": "2026-12-29T00:00:00+00:00",
+      "timeKnown": true,
+      "state": "scheduled",
+      "statusLabel": "Mon, December 28th at 7:00 PM EST",
+      "away": {
+        "espnId": "2920",
+        "team": "Mobile",
+        "rank": null,
+        "logo": null,
+        "inDirectory": false,
+        "score": "0"
+      },
+      "home": {
+        "espnId": "6",
+        "team": "South Alabama",
+        "rank": null,
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+        "inDirectory": true,
+        "score": "0"
+      },
+      "winnerId": null,
+      "neutral": false,
+      "model": null
+    },
+    {
       "id": "401906799",
       "season": 2027,
       "startAt": "2026-12-29T00:30:00+00:00",
@@ -87196,35 +87225,6 @@
         "team": "Northern Arizona",
         "rank": null,
         "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
-        "inDirectory": true,
-        "score": "0"
-      },
-      "winnerId": null,
-      "neutral": false,
-      "model": null
-    },
-    {
-      "id": "401930569",
-      "season": 2027,
-      "startAt": "2026-12-29T01:00:00+00:00",
-      "day": "2026-12-28",
-      "lockAt": "2026-12-29T01:00:00+00:00",
-      "timeKnown": true,
-      "state": "scheduled",
-      "statusLabel": "Mon, December 28th at 8:00 PM EST",
-      "away": {
-        "espnId": "2920",
-        "team": "Mobile",
-        "rank": null,
-        "logo": null,
-        "inDirectory": false,
-        "score": "0"
-      },
-      "home": {
-        "espnId": "6",
-        "team": "South Alabama",
-        "rank": null,
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
         "inDirectory": true,
         "score": "0"
       },
