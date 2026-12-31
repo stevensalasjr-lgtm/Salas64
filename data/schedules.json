@@ -2,11 +2,11 @@
   "season": 2027,
   "source": "ESPN",
   "refreshHours": 6,
-  "updatedAt": "2026-12-30T19:31:58.094155+00:00",
+  "updatedAt": "2026-12-31T06:21:42.677443+00:00",
   "teams": {
     "Abilene Christian": {
       "espnId": "2000",
-      "updatedAt": "2026-12-30T19:31:48.419319+00:00",
+      "updatedAt": "2026-12-31T06:21:28.857142+00:00",
       "stale": false,
       "games": [
         {
@@ -461,7 +461,7 @@
     },
     "Air Force": {
       "espnId": "2005",
-      "updatedAt": "2026-12-30T19:31:48.922104+00:00",
+      "updatedAt": "2026-12-31T06:21:28.196837+00:00",
       "stale": false,
       "games": [
         {
@@ -930,7 +930,7 @@
     },
     "Akron": {
       "espnId": "2006",
-      "updatedAt": "2026-12-30T19:31:40.613500+00:00",
+      "updatedAt": "2026-12-31T06:21:18.140689+00:00",
       "stale": false,
       "games": [
         {
@@ -1109,11 +1109,11 @@
           "opponentEspnId": "113",
           "location": "away",
           "venue": "Mullins Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "81",
+          "opponentScore": "70",
+          "result": "W"
         },
         {
           "id": "401911072",
@@ -1372,7 +1372,7 @@
     "Alabama": {
       "espnId": "333",
       "updatedAt": "2026-12-30T19:31:38.887273+00:00",
-      "stale": false,
+      "stale": true,
       "games": [
         {
           "id": "401906757",
@@ -1826,7 +1826,7 @@
     },
     "Alabama A&M": {
       "espnId": "2010",
-      "updatedAt": "2026-12-30T19:31:53.214475+00:00",
+      "updatedAt": "2026-12-31T06:21:35.440322+00:00",
       "stale": false,
       "games": [
         {
@@ -2019,11 +2019,11 @@
           "opponentEspnId": "2730",
           "location": "home",
           "venue": "Event Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "75",
+          "opponentScore": "78",
+          "result": "L"
         },
         {
           "id": "401925645",
@@ -2281,7 +2281,7 @@
     },
     "Alabama State": {
       "espnId": "2011",
-      "updatedAt": "2026-12-30T19:31:56.861501+00:00",
+      "updatedAt": "2026-12-31T06:21:40.376740+00:00",
       "stale": false,
       "games": [
         {
@@ -2488,11 +2488,11 @@
           "opponentEspnId": "2625",
           "location": "home",
           "venue": "Dunn-Oliver Acadome",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "72",
+          "opponentScore": "70",
+          "result": "W"
         },
         {
           "id": "401925668",
@@ -2750,7 +2750,7 @@
     },
     "Alcorn State": {
       "espnId": "2016",
-      "updatedAt": "2026-12-30T19:31:57.862284+00:00",
+      "updatedAt": "2026-12-31T06:21:42.376710+00:00",
       "stale": false,
       "games": [
         {
@@ -3205,7 +3205,7 @@
     },
     "American University": {
       "espnId": "44",
-      "updatedAt": "2026-12-30T19:31:47.434188+00:00",
+      "updatedAt": "2026-12-31T06:21:27.729538+00:00",
       "stale": false,
       "games": [
         {
@@ -3412,11 +3412,11 @@
           "opponentEspnId": "2329",
           "location": "away",
           "venue": "Stabler Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "78",
+          "opponentScore": "68",
+          "result": "W"
         },
         {
           "id": "401921292",
@@ -3660,7 +3660,7 @@
     },
     "App State": {
       "espnId": "2026",
-      "updatedAt": "2026-12-30T19:31:42.967934+00:00",
+      "updatedAt": "2026-12-31T06:21:21.704547+00:00",
       "stale": false,
       "games": [
         {
@@ -4101,7 +4101,7 @@
     },
     "Arizona": {
       "espnId": "12",
-      "updatedAt": "2026-12-30T19:31:35.882085+00:00",
+      "updatedAt": "2026-12-31T06:21:09.643869+00:00",
       "stale": false,
       "games": [
         {
@@ -4556,7 +4556,7 @@
     },
     "Arizona State": {
       "espnId": "9",
-      "updatedAt": "2026-12-30T19:31:39.233122+00:00",
+      "updatedAt": "2026-12-31T06:21:15.548899+00:00",
       "stale": false,
       "games": [
         {
@@ -5011,7 +5011,7 @@
     },
     "Arkansas": {
       "espnId": "8",
-      "updatedAt": "2026-12-30T19:31:38.255560+00:00",
+      "updatedAt": "2026-12-31T06:21:13.404345+00:00",
       "stale": false,
       "games": [
         {
@@ -5466,7 +5466,7 @@
     },
     "Arkansas State": {
       "espnId": "2032",
-      "updatedAt": "2026-12-30T19:31:42.125172+00:00",
+      "updatedAt": "2026-12-31T06:21:20.406258+00:00",
       "stale": false,
       "games": [
         {
@@ -5907,7 +5907,7 @@
     },
     "Arkansas-Pine Bluff": {
       "espnId": "2029",
-      "updatedAt": "2026-12-30T19:31:57.601740+00:00",
+      "updatedAt": "2026-12-31T06:21:41.864201+00:00",
       "stale": false,
       "games": [
         {
@@ -6348,7 +6348,7 @@
     },
     "Army": {
       "espnId": "349",
-      "updatedAt": "2026-12-30T19:31:53.795219+00:00",
+      "updatedAt": "2026-12-31T06:21:35.142801+00:00",
       "stale": false,
       "games": [
         {
@@ -6555,11 +6555,11 @@
           "opponentEspnId": "107",
           "location": "away",
           "venue": "Hart Center Arena",
-          "status": "in-progress",
-          "statusLabel": "5:52 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "75",
+          "opponentScore": "56",
+          "result": "W"
         },
         {
           "id": "401921272",
@@ -6803,7 +6803,7 @@
     },
     "Auburn": {
       "espnId": "2",
-      "updatedAt": "2026-12-30T19:31:37.288123+00:00",
+      "updatedAt": "2026-12-31T06:21:11.751245+00:00",
       "stale": false,
       "games": [
         {
@@ -7258,7 +7258,7 @@
     },
     "Austin Peay": {
       "espnId": "2046",
-      "updatedAt": "2026-12-30T19:31:50.852262+00:00",
+      "updatedAt": "2026-12-31T06:21:32.397090+00:00",
       "stale": false,
       "games": [
         {
@@ -7713,7 +7713,7 @@
     },
     "BYU": {
       "espnId": "252",
-      "updatedAt": "2026-12-30T19:31:36.268956+00:00",
+      "updatedAt": "2026-12-31T06:21:10.224761+00:00",
       "stale": false,
       "games": [
         {
@@ -8168,7 +8168,7 @@
     },
     "Ball State": {
       "espnId": "2050",
-      "updatedAt": "2026-12-30T19:31:53.021281+00:00",
+      "updatedAt": "2026-12-31T06:21:33.983562+00:00",
       "stale": false,
       "games": [
         {
@@ -8609,7 +8609,7 @@
     },
     "Baylor": {
       "espnId": "239",
-      "updatedAt": "2026-12-30T19:31:37.553803+00:00",
+      "updatedAt": "2026-12-31T06:21:11.502672+00:00",
       "stale": false,
       "games": [
         {
@@ -9064,7 +9064,7 @@
     },
     "Bellarmine": {
       "espnId": "91",
-      "updatedAt": "2026-12-30T19:31:48.607147+00:00",
+      "updatedAt": "2026-12-31T06:21:28.592082+00:00",
       "stale": false,
       "games": [
         {
@@ -9519,7 +9519,7 @@
     },
     "Belmont": {
       "espnId": "2057",
-      "updatedAt": "2026-12-30T19:31:45.606107+00:00",
+      "updatedAt": "2026-12-31T06:21:27.100205+00:00",
       "stale": false,
       "games": [
         {
@@ -9974,7 +9974,7 @@
     },
     "Bethune-Cookman": {
       "espnId": "2065",
-      "updatedAt": "2026-12-30T19:31:49.849340+00:00",
+      "updatedAt": "2026-12-31T06:21:31.850239+00:00",
       "stale": false,
       "games": [
         {
@@ -10429,7 +10429,7 @@
     },
     "Binghamton": {
       "espnId": "2066",
-      "updatedAt": "2026-12-30T19:31:52.208037+00:00",
+      "updatedAt": "2026-12-31T06:21:33.574440+00:00",
       "stale": false,
       "games": [
         {
@@ -10870,7 +10870,7 @@
     },
     "Boise State": {
       "espnId": "68",
-      "updatedAt": "2026-12-30T19:31:40.634476+00:00",
+      "updatedAt": "2026-12-31T06:21:18.668973+00:00",
       "stale": false,
       "games": [
         {
@@ -11311,7 +11311,7 @@
     },
     "Boston College": {
       "espnId": "103",
-      "updatedAt": "2026-12-30T19:31:40.228079+00:00",
+      "updatedAt": "2026-12-31T06:21:17.848865+00:00",
       "stale": false,
       "games": [
         {
@@ -11766,7 +11766,7 @@
     },
     "Boston University": {
       "espnId": "104",
-      "updatedAt": "2026-12-30T19:31:43.585058+00:00",
+      "updatedAt": "2026-12-31T06:21:22.807301+00:00",
       "stale": false,
       "games": [
         {
@@ -11959,11 +11959,11 @@
           "opponentEspnId": "2352",
           "location": "away",
           "venue": "Reitz Arena",
-          "status": "in-progress",
-          "statusLabel": "6:36 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "77",
+          "opponentScore": "70",
+          "result": "W"
         },
         {
           "id": "401923405",
@@ -12207,7 +12207,7 @@
     },
     "Bowling Green": {
       "espnId": "189",
-      "updatedAt": "2026-12-30T19:31:46.151196+00:00",
+      "updatedAt": "2026-12-31T06:21:25.315307+00:00",
       "stale": false,
       "games": [
         {
@@ -12648,7 +12648,7 @@
     },
     "Bradley": {
       "espnId": "71",
-      "updatedAt": "2026-12-30T19:31:54.811090+00:00",
+      "updatedAt": "2026-12-31T06:21:36.755344+00:00",
       "stale": false,
       "games": [
         {
@@ -13089,7 +13089,7 @@
     },
     "Brown": {
       "espnId": "225",
-      "updatedAt": "2026-12-30T19:31:51.665412+00:00",
+      "updatedAt": "2026-12-31T06:21:32.575962+00:00",
       "stale": false,
       "games": [
         {
@@ -13502,7 +13502,7 @@
     },
     "Bryant": {
       "espnId": "2803",
-      "updatedAt": "2026-12-30T19:31:54.807304+00:00",
+      "updatedAt": "2026-12-31T06:21:37.618232+00:00",
       "stale": false,
       "games": [
         {
@@ -13957,7 +13957,7 @@
     },
     "Bucknell": {
       "espnId": "2083",
-      "updatedAt": "2026-12-30T19:31:54.445118+00:00",
+      "updatedAt": "2026-12-31T06:21:37.127394+00:00",
       "stale": false,
       "games": [
         {
@@ -14164,11 +14164,11 @@
           "opponentEspnId": "2142",
           "location": "home",
           "venue": "Sojka Pavilion",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "45",
+          "opponentScore": "68",
+          "result": "L"
         },
         {
           "id": "401921249",
@@ -14412,7 +14412,7 @@
     },
     "Buffalo": {
       "espnId": "2084",
-      "updatedAt": "2026-12-30T19:31:47.594878+00:00",
+      "updatedAt": "2026-12-31T06:21:28.238189+00:00",
       "stale": false,
       "games": [
         {
@@ -14853,7 +14853,7 @@
     },
     "Butler": {
       "espnId": "2086",
-      "updatedAt": "2026-12-30T19:31:41.303915+00:00",
+      "updatedAt": "2026-12-31T06:21:19.265669+00:00",
       "stale": false,
       "games": [
         {
@@ -15308,7 +15308,7 @@
     },
     "Cal Poly": {
       "espnId": "13",
-      "updatedAt": "2026-12-30T19:31:50.792552+00:00",
+      "updatedAt": "2026-12-31T06:21:32.195703+00:00",
       "stale": false,
       "games": [
         {
@@ -15749,7 +15749,7 @@
     },
     "Cal State Bakersfield": {
       "espnId": "2934",
-      "updatedAt": "2026-12-30T19:31:44.508084+00:00",
+      "updatedAt": "2026-12-31T06:21:23.671171+00:00",
       "stale": false,
       "games": [
         {
@@ -16204,7 +16204,7 @@
     },
     "Cal State Fullerton": {
       "espnId": "2239",
-      "updatedAt": "2026-12-30T19:31:41.850539+00:00",
+      "updatedAt": "2026-12-31T06:21:20.152180+00:00",
       "stale": false,
       "games": [
         {
@@ -16659,7 +16659,7 @@
     },
     "Cal State Northridge": {
       "espnId": "2463",
-      "updatedAt": "2026-12-30T19:31:45.931227+00:00",
+      "updatedAt": "2026-12-31T06:21:25.552460+00:00",
       "stale": false,
       "games": [
         {
@@ -17114,7 +17114,7 @@
     },
     "California": {
       "espnId": "25",
-      "updatedAt": "2026-12-30T19:31:38.155123+00:00",
+      "updatedAt": "2026-12-31T06:21:14.458407+00:00",
       "stale": false,
       "games": [
         {
@@ -17321,11 +17321,11 @@
           "opponentEspnId": "153",
           "location": "away",
           "venue": "Dean E. Smith Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "62",
+          "opponentScore": "79",
+          "result": "L"
         },
         {
           "id": "401918100",
@@ -17569,7 +17569,7 @@
     },
     "California Baptist": {
       "espnId": "2856",
-      "updatedAt": "2026-12-30T19:31:54.010609+00:00",
+      "updatedAt": "2026-12-31T06:21:36.155577+00:00",
       "stale": false,
       "games": [
         {
@@ -18024,7 +18024,7 @@
     },
     "Campbell": {
       "espnId": "2097",
-      "updatedAt": "2026-12-30T19:31:46.928422+00:00",
+      "updatedAt": "2026-12-31T06:21:27.084116+00:00",
       "stale": false,
       "games": [
         {
@@ -18479,7 +18479,7 @@
     },
     "Canisius": {
       "espnId": "2099",
-      "updatedAt": "2026-12-30T19:31:57.843924+00:00",
+      "updatedAt": "2026-12-31T06:21:42.038505+00:00",
       "stale": false,
       "games": [
         {
@@ -18934,7 +18934,7 @@
     },
     "Central Arkansas": {
       "espnId": "2110",
-      "updatedAt": "2026-12-30T19:31:41.976615+00:00",
+      "updatedAt": "2026-12-31T06:21:20.115098+00:00",
       "stale": false,
       "games": [
         {
@@ -19389,7 +19389,7 @@
     },
     "Central Connecticut": {
       "espnId": "2115",
-      "updatedAt": "2026-12-30T19:31:53.727852+00:00",
+      "updatedAt": "2026-12-31T06:21:35.494290+00:00",
       "stale": false,
       "games": [
         {
@@ -19816,7 +19816,7 @@
     },
     "Central Michigan": {
       "espnId": "2117",
-      "updatedAt": "2026-12-30T19:31:52.611529+00:00",
+      "updatedAt": "2026-12-31T06:21:34.779274+00:00",
       "stale": false,
       "games": [
         {
@@ -20257,7 +20257,7 @@
     },
     "Charleston": {
       "espnId": "232",
-      "updatedAt": "2026-12-30T19:31:46.030480+00:00",
+      "updatedAt": "2026-12-31T06:21:25.431853+00:00",
       "stale": false,
       "games": [
         {
@@ -20712,7 +20712,7 @@
     },
     "Charleston Southern": {
       "espnId": "2127",
-      "updatedAt": "2026-12-30T19:31:51.173232+00:00",
+      "updatedAt": "2026-12-31T06:21:32.737377+00:00",
       "stale": false,
       "games": [
         {
@@ -21167,7 +21167,7 @@
     },
     "Charlotte": {
       "espnId": "2429",
-      "updatedAt": "2026-12-30T19:31:40.136125+00:00",
+      "updatedAt": "2026-12-31T06:21:17.675331+00:00",
       "stale": false,
       "games": [
         {
@@ -21622,7 +21622,7 @@
     },
     "Chattanooga": {
       "espnId": "236",
-      "updatedAt": "2026-12-30T19:31:46.630907+00:00",
+      "updatedAt": "2026-12-31T06:21:27.920323+00:00",
       "stale": false,
       "games": [
         {
@@ -21829,11 +21829,11 @@
           "opponentEspnId": "2717",
           "location": "away",
           "venue": "Ramsey Center",
-          "status": "in-progress",
-          "statusLabel": "7:49 - 2nd Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "72",
+          "opponentScore": "73",
+          "result": "L"
         },
         {
           "id": "401911839",
@@ -22077,7 +22077,7 @@
     },
     "Chicago State": {
       "espnId": "2130",
-      "updatedAt": "2026-12-30T19:31:56.760155+00:00",
+      "updatedAt": "2026-12-31T06:21:41.408087+00:00",
       "stale": false,
       "games": [
         {
@@ -22532,7 +22532,7 @@
     },
     "Cincinnati": {
       "espnId": "2132",
-      "updatedAt": "2026-12-30T19:31:36.737822+00:00",
+      "updatedAt": "2026-12-31T06:21:11.089272+00:00",
       "stale": false,
       "games": [
         {
@@ -22987,7 +22987,7 @@
     },
     "Clemson": {
       "espnId": "228",
-      "updatedAt": "2026-12-30T19:31:44.118776+00:00",
+      "updatedAt": "2026-12-31T06:21:23.480032+00:00",
       "stale": false,
       "games": [
         {
@@ -23442,7 +23442,7 @@
     },
     "Cleveland State": {
       "espnId": "325",
-      "updatedAt": "2026-12-30T19:31:54.520115+00:00",
+      "updatedAt": "2026-12-31T06:21:36.802563+00:00",
       "stale": false,
       "games": [
         {
@@ -23635,11 +23635,11 @@
           "opponentEspnId": "2750",
           "location": "home",
           "venue": "Wolstein Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "66",
+          "opponentScore": "100",
+          "result": "L"
         },
         {
           "id": "401919224",
@@ -23883,7 +23883,7 @@
     },
     "Coastal Carolina": {
       "espnId": "324",
-      "updatedAt": "2026-12-30T19:31:50.087785+00:00",
+      "updatedAt": "2026-12-31T06:21:30.127026+00:00",
       "stale": false,
       "games": [
         {
@@ -24324,7 +24324,7 @@
     },
     "Colgate": {
       "espnId": "2142",
-      "updatedAt": "2026-12-30T19:31:45.780404+00:00",
+      "updatedAt": "2026-12-31T06:21:25.800827+00:00",
       "stale": false,
       "games": [
         {
@@ -24531,11 +24531,11 @@
           "opponentEspnId": "2083",
           "location": "away",
           "venue": "Sojka Pavilion",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "68",
+          "opponentScore": "45",
+          "result": "W"
         },
         {
           "id": "401920781",
@@ -24779,7 +24779,7 @@
     },
     "Colorado": {
       "espnId": "38",
-      "updatedAt": "2026-12-30T19:31:41.761371+00:00",
+      "updatedAt": "2026-12-31T06:21:19.735685+00:00",
       "stale": false,
       "games": [
         {
@@ -25234,7 +25234,7 @@
     },
     "Colorado State": {
       "espnId": "36",
-      "updatedAt": "2026-12-30T19:31:43.120473+00:00",
+      "updatedAt": "2026-12-31T06:21:21.772169+00:00",
       "stale": false,
       "games": [
         {
@@ -25441,11 +25441,11 @@
           "opponentEspnId": "275",
           "location": "away",
           "venue": "Kohl Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "61",
+          "opponentScore": "69",
+          "result": "L"
         },
         {
           "id": "401929178",
@@ -25689,7 +25689,7 @@
     },
     "Columbia": {
       "espnId": "171",
-      "updatedAt": "2026-12-30T19:31:43.905473+00:00",
+      "updatedAt": "2026-12-31T06:21:23.398468+00:00",
       "stale": false,
       "games": [
         {
@@ -26102,7 +26102,7 @@
     },
     "Coppin State": {
       "espnId": "2154",
-      "updatedAt": "2026-12-30T19:31:57.396228+00:00",
+      "updatedAt": "2026-12-31T06:21:41.274714+00:00",
       "stale": false,
       "games": [
         {
@@ -26557,7 +26557,7 @@
     },
     "Cornell": {
       "espnId": "172",
-      "updatedAt": "2026-12-30T19:31:46.403784+00:00",
+      "updatedAt": "2026-12-31T06:21:26.467677+00:00",
       "stale": false,
       "games": [
         {
@@ -26984,7 +26984,7 @@
     },
     "Creighton": {
       "espnId": "156",
-      "updatedAt": "2026-12-30T19:31:38.410847+00:00",
+      "updatedAt": "2026-12-31T06:21:13.882246+00:00",
       "stale": false,
       "games": [
         {
@@ -27453,7 +27453,7 @@
     },
     "Dartmouth": {
       "espnId": "159",
-      "updatedAt": "2026-12-30T19:31:49.201795+00:00",
+      "updatedAt": "2026-12-31T06:21:29.679801+00:00",
       "stale": false,
       "games": [
         {
@@ -27852,7 +27852,7 @@
     },
     "Davidson": {
       "espnId": "2166",
-      "updatedAt": "2026-12-30T19:31:39.437364+00:00",
+      "updatedAt": "2026-12-31T06:21:16.115384+00:00",
       "stale": false,
       "games": [
         {
@@ -28059,11 +28059,11 @@
           "opponentEspnId": "2184",
           "location": "away",
           "venue": "UPMC Cooper Fieldhouse",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "85",
+          "opponentScore": "57",
+          "result": "W"
         },
         {
           "id": "401927216",
@@ -28307,7 +28307,7 @@
     },
     "Dayton": {
       "espnId": "2168",
-      "updatedAt": "2026-12-30T19:31:45.265413+00:00",
+      "updatedAt": "2026-12-31T06:21:24.692172+00:00",
       "stale": false,
       "games": [
         {
@@ -28514,11 +28514,11 @@
           "opponentEspnId": "2325",
           "location": "home",
           "venue": "UD Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "81",
+          "opponentScore": "66",
+          "result": "W"
         },
         {
           "id": "401927216",
@@ -28762,7 +28762,7 @@
     },
     "DePaul": {
       "espnId": "305",
-      "updatedAt": "2026-12-30T19:31:38.616305+00:00",
+      "updatedAt": "2026-12-31T06:21:15.222625+00:00",
       "stale": false,
       "games": [
         {
@@ -28955,11 +28955,11 @@
           "opponentEspnId": "2550",
           "location": "home",
           "venue": "Wintrust Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "73",
+          "opponentScore": "64",
+          "result": "W"
         },
         {
           "id": "401920584",
@@ -29217,7 +29217,7 @@
     },
     "Delaware": {
       "espnId": "48",
-      "updatedAt": "2026-12-30T19:31:43.575704+00:00",
+      "updatedAt": "2026-12-31T06:21:22.525222+00:00",
       "stale": false,
       "games": [
         {
@@ -29672,7 +29672,7 @@
     },
     "Delaware State": {
       "espnId": "2169",
-      "updatedAt": "2026-12-30T19:31:54.366170+00:00",
+      "updatedAt": "2026-12-31T06:21:39.236726+00:00",
       "stale": false,
       "games": [
         {
@@ -30085,7 +30085,7 @@
     },
     "Denver": {
       "espnId": "2172",
-      "updatedAt": "2026-12-30T19:31:50.330547+00:00",
+      "updatedAt": "2026-12-31T06:21:31.758067+00:00",
       "stale": false,
       "games": [
         {
@@ -30540,7 +30540,7 @@
     },
     "Detroit Mercy": {
       "espnId": "2174",
-      "updatedAt": "2026-12-30T19:31:56.187776+00:00",
+      "updatedAt": "2026-12-31T06:21:39.521011+00:00",
       "stale": false,
       "games": [
         {
@@ -30705,11 +30705,11 @@
           "opponentEspnId": "270",
           "location": "home",
           "venue": "Calihan Hall",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "80",
+          "opponentScore": "86",
+          "result": "L"
         },
         {
           "id": "401919220",
@@ -30953,7 +30953,7 @@
     },
     "Drake": {
       "espnId": "2181",
-      "updatedAt": "2026-12-30T19:31:46.375886+00:00",
+      "updatedAt": "2026-12-31T06:21:27.403844+00:00",
       "stale": false,
       "games": [
         {
@@ -31408,7 +31408,7 @@
     },
     "Drexel": {
       "espnId": "2182",
-      "updatedAt": "2026-12-30T19:31:48.785835+00:00",
+      "updatedAt": "2026-12-31T06:21:29.317320+00:00",
       "stale": false,
       "games": [
         {
@@ -31863,7 +31863,7 @@
     },
     "Duke": {
       "espnId": "150",
-      "updatedAt": "2026-12-30T19:31:35.765111+00:00",
+      "updatedAt": "2026-12-31T06:21:09.007560+00:00",
       "stale": false,
       "games": [
         {
@@ -32056,11 +32056,11 @@
           "opponentEspnId": "59",
           "location": "away",
           "venue": "McCamish Pavilion",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "80",
+          "opponentScore": "60",
+          "result": "W"
         },
         {
           "id": "401918100",
@@ -32318,7 +32318,7 @@
     },
     "Duquesne": {
       "espnId": "2184",
-      "updatedAt": "2026-12-30T19:31:45.876248+00:00",
+      "updatedAt": "2026-12-31T06:21:25.718503+00:00",
       "stale": false,
       "games": [
         {
@@ -32525,11 +32525,11 @@
           "opponentEspnId": "2166",
           "location": "home",
           "venue": "UPMC Cooper Fieldhouse",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "57",
+          "opponentScore": "85",
+          "result": "L"
         },
         {
           "id": "401927217",
@@ -32773,7 +32773,7 @@
     },
     "East Carolina": {
       "espnId": "151",
-      "updatedAt": "2026-12-30T19:31:52.394567+00:00",
+      "updatedAt": "2026-12-31T06:21:34.577738+00:00",
       "stale": false,
       "games": [
         {
@@ -32980,11 +32980,11 @@
           "opponentEspnId": "235",
           "location": "away",
           "venue": "FedExForum",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 9:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "73",
+          "opponentScore": "89",
+          "result": "L"
         },
         {
           "id": "401927637",
@@ -33228,7 +33228,7 @@
     },
     "East Tennessee State": {
       "espnId": "2193",
-      "updatedAt": "2026-12-30T19:31:44.922539+00:00",
+      "updatedAt": "2026-12-31T06:21:24.012315+00:00",
       "stale": false,
       "games": [
         {
@@ -33449,11 +33449,11 @@
           "opponentEspnId": "2382",
           "location": "away",
           "venue": "Hawkins Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "82",
+          "opponentScore": "80",
+          "result": "W"
         },
         {
           "id": "401911840",
@@ -33683,7 +33683,7 @@
     },
     "East Texas A&M": {
       "espnId": "2837",
-      "updatedAt": "2026-12-30T19:31:54.958486+00:00",
+      "updatedAt": "2026-12-31T06:21:38.055390+00:00",
       "stale": false,
       "games": [
         {
@@ -34138,7 +34138,7 @@
     },
     "Eastern Illinois": {
       "espnId": "2197",
-      "updatedAt": "2026-12-30T19:31:56.719412+00:00",
+      "updatedAt": "2026-12-31T06:21:40.023973+00:00",
       "stale": false,
       "games": [
         {
@@ -34593,7 +34593,7 @@
     },
     "Eastern Kentucky": {
       "espnId": "2198",
-      "updatedAt": "2026-12-30T19:31:51.792674+00:00",
+      "updatedAt": "2026-12-31T06:21:33.875139+00:00",
       "stale": false,
       "games": [
         {
@@ -35048,7 +35048,7 @@
     },
     "Eastern Michigan": {
       "espnId": "2199",
-      "updatedAt": "2026-12-30T19:31:45.103577+00:00",
+      "updatedAt": "2026-12-31T06:21:24.365691+00:00",
       "stale": false,
       "games": [
         {
@@ -35489,7 +35489,7 @@
     },
     "Eastern Washington": {
       "espnId": "331",
-      "updatedAt": "2026-12-30T19:31:52.325207+00:00",
+      "updatedAt": "2026-12-31T06:21:34.566354+00:00",
       "stale": false,
       "games": [
         {
@@ -35944,7 +35944,7 @@
     },
     "Elon": {
       "espnId": "2210",
-      "updatedAt": "2026-12-30T19:31:46.735789+00:00",
+      "updatedAt": "2026-12-31T06:21:26.593170+00:00",
       "stale": false,
       "games": [
         {
@@ -36399,7 +36399,7 @@
     },
     "Evansville": {
       "espnId": "339",
-      "updatedAt": "2026-12-30T19:31:46.868782+00:00",
+      "updatedAt": "2026-12-31T06:21:29.577699+00:00",
       "stale": false,
       "games": [
         {
@@ -36614,14 +36614,14 @@
         },
         {
           "id": "401922535",
-          "date": "2027-01-06T01:00Z",
+          "date": "2027-01-06T02:00Z",
           "timeKnown": true,
           "opponent": "Indiana St",
           "opponentEspnId": "282",
           "location": "home",
           "venue": "Ford Center",
           "status": "scheduled",
-          "statusLabel": "Tue, January 5th at 8:00 PM EST",
+          "statusLabel": "Tue, January 5th at 9:00 PM EST",
           "teamScore": null,
           "opponentScore": null,
           "result": null
@@ -36840,7 +36840,7 @@
     },
     "Fairfield": {
       "espnId": "2217",
-      "updatedAt": "2026-12-30T19:31:47.624417+00:00",
+      "updatedAt": "2026-12-31T06:21:29.455175+00:00",
       "stale": false,
       "games": [
         {
@@ -37281,7 +37281,7 @@
     },
     "Fairleigh Dickinson": {
       "espnId": "161",
-      "updatedAt": "2026-12-30T19:31:49.554178+00:00",
+      "updatedAt": "2026-12-31T06:21:31.584650+00:00",
       "stale": false,
       "games": [
         {
@@ -37736,7 +37736,7 @@
     },
     "Florida": {
       "espnId": "57",
-      "updatedAt": "2026-12-30T19:31:36.311823+00:00",
+      "updatedAt": "2026-12-31T06:21:09.836754+00:00",
       "stale": false,
       "games": [
         {
@@ -38191,7 +38191,7 @@
     },
     "Florida A&M": {
       "espnId": "50",
-      "updatedAt": "2026-12-30T19:31:57.850468+00:00",
+      "updatedAt": "2026-12-31T06:21:42.479327+00:00",
       "stale": false,
       "games": [
         {
@@ -38384,11 +38384,11 @@
           "opponentEspnId": "7639",
           "location": "home",
           "venue": "Al Lawson Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "74",
+          "opponentScore": "84",
+          "result": "L"
         },
         {
           "id": "401925719",
@@ -38646,7 +38646,7 @@
     },
     "Florida Atlantic": {
       "espnId": "2226",
-      "updatedAt": "2026-12-30T19:31:46.570287+00:00",
+      "updatedAt": "2026-12-31T06:21:26.424672+00:00",
       "stale": false,
       "games": [
         {
@@ -39101,7 +39101,7 @@
     },
     "Florida Gulf Coast": {
       "espnId": "526",
-      "updatedAt": "2026-12-30T19:31:48.608719+00:00",
+      "updatedAt": "2026-12-31T06:21:28.590131+00:00",
       "stale": false,
       "games": [
         {
@@ -39556,7 +39556,7 @@
     },
     "Florida International": {
       "espnId": "2229",
-      "updatedAt": "2026-12-30T19:31:43.826188+00:00",
+      "updatedAt": "2026-12-31T06:21:22.921296+00:00",
       "stale": false,
       "games": [
         {
@@ -39997,7 +39997,7 @@
     },
     "Florida State": {
       "espnId": "52",
-      "updatedAt": "2026-12-30T19:31:39.808651+00:00",
+      "updatedAt": "2026-12-31T06:21:15.903582+00:00",
       "stale": false,
       "games": [
         {
@@ -40452,7 +40452,7 @@
     },
     "Fordham": {
       "espnId": "2230",
-      "updatedAt": "2026-12-30T19:31:40.823583+00:00",
+      "updatedAt": "2026-12-31T06:21:19.351315+00:00",
       "stale": false,
       "games": [
         {
@@ -40659,11 +40659,11 @@
           "opponentEspnId": "139",
           "location": "home",
           "venue": "Rose Hill Gym",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "91",
+          "opponentScore": "82",
+          "result": "W"
         },
         {
           "id": "401927218",
@@ -40907,7 +40907,7 @@
     },
     "Fresno State": {
       "espnId": "278",
-      "updatedAt": "2026-12-30T19:31:46.955867+00:00",
+      "updatedAt": "2026-12-31T06:21:30.662934+00:00",
       "stale": false,
       "games": [
         {
@@ -41348,7 +41348,7 @@
     },
     "Furman": {
       "espnId": "231",
-      "updatedAt": "2026-12-30T19:31:41.714555+00:00",
+      "updatedAt": "2026-12-31T06:21:19.995970+00:00",
       "stale": false,
       "games": [
         {
@@ -41569,11 +41569,11 @@
           "opponentEspnId": "2678",
           "location": "away",
           "venue": "Cameron Hall",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "83",
+          "opponentScore": "78",
+          "result": "W"
         },
         {
           "id": "401911841",
@@ -41803,7 +41803,7 @@
     },
     "Gardner-Webb": {
       "espnId": "2241",
-      "updatedAt": "2026-12-30T19:31:55.741535+00:00",
+      "updatedAt": "2026-12-31T06:21:38.572908+00:00",
       "stale": false,
       "games": [
         {
@@ -42244,7 +42244,7 @@
     },
     "George Mason": {
       "espnId": "2244",
-      "updatedAt": "2026-12-30T19:31:39.336543+00:00",
+      "updatedAt": "2026-12-31T06:21:16.324385+00:00",
       "stale": false,
       "games": [
         {
@@ -42451,11 +42451,11 @@
           "opponentEspnId": "257",
           "location": "home",
           "venue": "EagleBank Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "87",
+          "opponentScore": "74",
+          "result": "W"
         },
         {
           "id": "401927219",
@@ -42699,7 +42699,7 @@
     },
     "George Washington": {
       "espnId": "45",
-      "updatedAt": "2026-12-30T19:31:36.922017+00:00",
+      "updatedAt": "2026-12-31T06:21:11.632580+00:00",
       "stale": false,
       "games": [
         {
@@ -42906,11 +42906,11 @@
           "opponentEspnId": "2350",
           "location": "away",
           "venue": "Gentile Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final/2OT",
+          "teamScore": "98",
+          "opponentScore": "93",
+          "result": "W"
         },
         {
           "id": "401927221",
@@ -43154,7 +43154,7 @@
     },
     "Georgetown": {
       "espnId": "46",
-      "updatedAt": "2026-12-30T19:31:41.922936+00:00",
+      "updatedAt": "2026-12-31T06:21:20.576905+00:00",
       "stale": false,
       "games": [
         {
@@ -43361,11 +43361,11 @@
           "opponentEspnId": "2752",
           "location": "home",
           "venue": "Capital One Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "85",
+          "opponentScore": "83",
+          "result": "W"
         },
         {
           "id": "401920588",
@@ -43609,7 +43609,7 @@
     },
     "Georgia": {
       "espnId": "61",
-      "updatedAt": "2026-12-30T19:31:38.849626+00:00",
+      "updatedAt": "2026-12-31T06:21:12.436954+00:00",
       "stale": false,
       "games": [
         {
@@ -44064,7 +44064,7 @@
     },
     "Georgia Southern": {
       "espnId": "290",
-      "updatedAt": "2026-12-30T19:31:53.240109+00:00",
+      "updatedAt": "2026-12-31T06:21:35.900331+00:00",
       "stale": false,
       "games": [
         {
@@ -44505,7 +44505,7 @@
     },
     "Georgia State": {
       "espnId": "2247",
-      "updatedAt": "2026-12-30T19:31:48.883400+00:00",
+      "updatedAt": "2026-12-31T06:21:29.199719+00:00",
       "stale": false,
       "games": [
         {
@@ -44946,7 +44946,7 @@
     },
     "Georgia Tech": {
       "espnId": "59",
-      "updatedAt": "2026-12-30T19:31:46.431038+00:00",
+      "updatedAt": "2026-12-31T06:21:26.055123+00:00",
       "stale": false,
       "games": [
         {
@@ -45153,11 +45153,11 @@
           "opponentEspnId": "150",
           "location": "home",
           "venue": "McCamish Pavilion",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "60",
+          "opponentScore": "80",
+          "result": "L"
         },
         {
           "id": "401918105",
@@ -45401,7 +45401,7 @@
     },
     "Gonzaga": {
       "espnId": "2250",
-      "updatedAt": "2026-12-30T19:31:37.369542+00:00",
+      "updatedAt": "2026-12-31T06:21:12.157639+00:00",
       "stale": false,
       "games": [
         {
@@ -45842,7 +45842,7 @@
     },
     "Grambling": {
       "espnId": "2755",
-      "updatedAt": "2026-12-30T19:31:49.185619+00:00",
+      "updatedAt": "2026-12-31T06:21:29.638239+00:00",
       "stale": false,
       "games": [
         {
@@ -46297,7 +46297,7 @@
     },
     "Grand Canyon": {
       "espnId": "2253",
-      "updatedAt": "2026-12-30T19:31:37.207883+00:00",
+      "updatedAt": "2026-12-31T06:21:12.008529+00:00",
       "stale": false,
       "games": [
         {
@@ -46752,7 +46752,7 @@
     },
     "Green Bay": {
       "espnId": "2739",
-      "updatedAt": "2026-12-30T19:31:50.317590+00:00",
+      "updatedAt": "2026-12-31T06:21:30.914779+00:00",
       "stale": false,
       "games": [
         {
@@ -46959,11 +46959,11 @@
           "opponentEspnId": "2473",
           "location": "away",
           "venue": "OU Credit Union O'rena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "57",
+          "opponentScore": "72",
+          "result": "L"
         },
         {
           "id": "401919220",
@@ -47207,7 +47207,7 @@
     },
     "Hampton": {
       "espnId": "2261",
-      "updatedAt": "2026-12-30T19:31:55.339138+00:00",
+      "updatedAt": "2026-12-31T06:21:38.302438+00:00",
       "stale": false,
       "games": [
         {
@@ -47662,7 +47662,7 @@
     },
     "Harvard": {
       "espnId": "108",
-      "updatedAt": "2026-12-30T19:31:51.427885+00:00",
+      "updatedAt": "2026-12-31T06:21:34.219294+00:00",
       "stale": false,
       "games": [
         {
@@ -48061,7 +48061,7 @@
     },
     "Hawai'i": {
       "espnId": "62",
-      "updatedAt": "2026-12-30T19:31:45.239213+00:00",
+      "updatedAt": "2026-12-31T06:21:24.430320+00:00",
       "stale": false,
       "games": [
         {
@@ -48488,7 +48488,7 @@
     },
     "High Point": {
       "espnId": "2272",
-      "updatedAt": "2026-12-30T19:31:37.516081+00:00",
+      "updatedAt": "2026-12-31T06:21:12.382254+00:00",
       "stale": false,
       "games": [
         {
@@ -48943,7 +48943,7 @@
     },
     "Hofstra": {
       "espnId": "2275",
-      "updatedAt": "2026-12-30T19:31:52.597372+00:00",
+      "updatedAt": "2026-12-31T06:21:32.562101+00:00",
       "stale": false,
       "games": [
         {
@@ -49398,7 +49398,7 @@
     },
     "Holy Cross": {
       "espnId": "107",
-      "updatedAt": "2026-12-30T19:31:57.094552+00:00",
+      "updatedAt": "2026-12-31T06:21:41.561024+00:00",
       "stale": false,
       "games": [
         {
@@ -49605,11 +49605,11 @@
           "opponentEspnId": "349",
           "location": "home",
           "venue": "Hart Center Arena",
-          "status": "in-progress",
-          "statusLabel": "5:52 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "56",
+          "opponentScore": "75",
+          "result": "L"
         },
         {
           "id": "401921292",
@@ -49853,7 +49853,7 @@
     },
     "Houston": {
       "espnId": "248",
-      "updatedAt": "2026-12-30T19:31:35.145179+00:00",
+      "updatedAt": "2026-12-31T06:21:07.682638+00:00",
       "stale": false,
       "games": [
         {
@@ -50308,7 +50308,7 @@
     },
     "Houston Christian": {
       "espnId": "2277",
-      "updatedAt": "2026-12-30T19:31:45.082224+00:00",
+      "updatedAt": "2026-12-31T06:21:24.707153+00:00",
       "stale": false,
       "games": [
         {
@@ -50763,7 +50763,7 @@
     },
     "Howard": {
       "espnId": "47",
-      "updatedAt": "2026-12-30T19:31:49.413399+00:00",
+      "updatedAt": "2026-12-31T06:21:29.961894+00:00",
       "stale": false,
       "games": [
         {
@@ -51218,7 +51218,7 @@
     },
     "IU Indianapolis": {
       "espnId": "85",
-      "updatedAt": "2026-12-30T19:31:48.704298+00:00",
+      "updatedAt": "2026-12-31T06:21:28.910094+00:00",
       "stale": false,
       "games": [
         {
@@ -51425,11 +51425,11 @@
           "opponentEspnId": "94",
           "location": "away",
           "venue": "Truist Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "79",
+          "opponentScore": "78",
+          "result": "W"
         },
         {
           "id": "401919225",
@@ -51673,7 +51673,7 @@
     },
     "Idaho": {
       "espnId": "70",
-      "updatedAt": "2026-12-30T19:31:47.866478+00:00",
+      "updatedAt": "2026-12-31T06:21:28.179880+00:00",
       "stale": false,
       "games": [
         {
@@ -51874,14 +51874,14 @@
         },
         {
           "id": "401913427",
-          "date": "2027-01-01T02:00Z",
+          "date": "2027-01-01T01:00Z",
           "timeKnown": true,
           "opponent": "Utah Tech",
           "opponentEspnId": "3101",
           "location": "home",
           "venue": "ICCU Arena",
           "status": "scheduled",
-          "statusLabel": "Thu, December 31st at 9:00 PM EST",
+          "statusLabel": "Thu, December 31st at 8:00 PM EST",
           "teamScore": null,
           "opponentScore": null,
           "result": null
@@ -52128,7 +52128,7 @@
     },
     "Idaho State": {
       "espnId": "304",
-      "updatedAt": "2026-12-30T19:31:53.326437+00:00",
+      "updatedAt": "2026-12-31T06:21:35.811043+00:00",
       "stale": false,
       "games": [
         {
@@ -52583,7 +52583,7 @@
     },
     "Illinois": {
       "espnId": "356",
-      "updatedAt": "2026-12-30T19:31:35.057427+00:00",
+      "updatedAt": "2026-12-31T06:21:07.736490+00:00",
       "stale": false,
       "games": [
         {
@@ -53038,7 +53038,7 @@
     },
     "Illinois State": {
       "espnId": "2287",
-      "updatedAt": "2026-12-30T19:31:43.532961+00:00",
+      "updatedAt": "2026-12-31T06:21:21.655879+00:00",
       "stale": false,
       "games": [
         {
@@ -53493,7 +53493,7 @@
     },
     "Incarnate Word": {
       "espnId": "2916",
-      "updatedAt": "2026-12-30T19:31:57.298810+00:00",
+      "updatedAt": "2026-12-31T06:21:41.215861+00:00",
       "stale": false,
       "games": [
         {
@@ -53962,7 +53962,7 @@
     },
     "Indiana": {
       "espnId": "84",
-      "updatedAt": "2026-12-30T19:31:35.283455+00:00",
+      "updatedAt": "2026-12-31T06:21:08.111039+00:00",
       "stale": false,
       "games": [
         {
@@ -54417,7 +54417,7 @@
     },
     "Indiana State": {
       "espnId": "282",
-      "updatedAt": "2026-12-30T19:31:53.365610+00:00",
+      "updatedAt": "2026-12-31T06:21:34.403331+00:00",
       "stale": false,
       "games": [
         {
@@ -54646,14 +54646,14 @@
         },
         {
           "id": "401922535",
-          "date": "2027-01-06T01:00Z",
+          "date": "2027-01-06T02:00Z",
           "timeKnown": true,
           "opponent": "Evansville",
           "opponentEspnId": "339",
           "location": "away",
           "venue": "Ford Center",
           "status": "scheduled",
-          "statusLabel": "Tue, January 5th at 8:00 PM EST",
+          "statusLabel": "Tue, January 5th at 9:00 PM EST",
           "teamScore": null,
           "opponentScore": null,
           "result": null
@@ -54872,7 +54872,7 @@
     },
     "Iona": {
       "espnId": "314",
-      "updatedAt": "2026-12-30T19:31:51.408241+00:00",
+      "updatedAt": "2026-12-31T06:21:33.514228+00:00",
       "stale": false,
       "games": [
         {
@@ -55327,7 +55327,7 @@
     },
     "Iowa": {
       "espnId": "2294",
-      "updatedAt": "2026-12-30T19:31:37.742389+00:00",
+      "updatedAt": "2026-12-31T06:21:12.351062+00:00",
       "stale": false,
       "games": [
         {
@@ -55782,7 +55782,7 @@
     },
     "Iowa State": {
       "espnId": "66",
-      "updatedAt": "2026-12-30T19:31:36.914657+00:00",
+      "updatedAt": "2026-12-31T06:21:11.149800+00:00",
       "stale": false,
       "games": [
         {
@@ -56237,7 +56237,7 @@
     },
     "Jackson State": {
       "espnId": "2296",
-      "updatedAt": "2026-12-30T19:31:56.140078+00:00",
+      "updatedAt": "2026-12-31T06:21:39.662733+00:00",
       "stale": false,
       "games": [
         {
@@ -56706,7 +56706,7 @@
     },
     "Jacksonville": {
       "espnId": "294",
-      "updatedAt": "2026-12-30T19:31:52.531563+00:00",
+      "updatedAt": "2026-12-31T06:21:34.147699+00:00",
       "stale": false,
       "games": [
         {
@@ -57147,7 +57147,7 @@
     },
     "Jacksonville State": {
       "espnId": "55",
-      "updatedAt": "2026-12-30T19:31:48.593901+00:00",
+      "updatedAt": "2026-12-31T06:21:28.953244+00:00",
       "stale": false,
       "games": [
         {
@@ -57602,7 +57602,7 @@
     },
     "James Madison": {
       "espnId": "256",
-      "updatedAt": "2026-12-30T19:31:41.331815+00:00",
+      "updatedAt": "2026-12-31T06:21:19.760085+00:00",
       "stale": false,
       "games": [
         {
@@ -58043,7 +58043,7 @@
     },
     "Kansas": {
       "espnId": "2305",
-      "updatedAt": "2026-12-30T19:31:35.960118+00:00",
+      "updatedAt": "2026-12-31T06:21:09.303582+00:00",
       "stale": false,
       "games": [
         {
@@ -58498,7 +58498,7 @@
     },
     "Kansas City": {
       "espnId": "140",
-      "updatedAt": "2026-12-30T19:31:49.535083+00:00",
+      "updatedAt": "2026-12-31T06:21:30.334102+00:00",
       "stale": false,
       "games": [
         {
@@ -58733,11 +58733,11 @@
           "opponentEspnId": "2876",
           "location": "home",
           "venue": "Swinney Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "88",
+          "opponentScore": "73",
+          "result": "W"
         },
         {
           "id": "401921018",
@@ -58953,7 +58953,7 @@
     },
     "Kansas State": {
       "espnId": "2306",
-      "updatedAt": "2026-12-30T19:31:44.767597+00:00",
+      "updatedAt": "2026-12-31T06:21:23.217766+00:00",
       "stale": false,
       "games": [
         {
@@ -59408,7 +59408,7 @@
     },
     "Kennesaw State": {
       "espnId": "338",
-      "updatedAt": "2026-12-30T19:31:42.543502+00:00",
+      "updatedAt": "2026-12-31T06:21:21.405804+00:00",
       "stale": false,
       "games": [
         {
@@ -59849,7 +59849,7 @@
     },
     "Kent State": {
       "espnId": "2309",
-      "updatedAt": "2026-12-30T19:31:43.232299+00:00",
+      "updatedAt": "2026-12-31T06:21:22.001029+00:00",
       "stale": false,
       "games": [
         {
@@ -60290,7 +60290,7 @@
     },
     "Kentucky": {
       "espnId": "96",
-      "updatedAt": "2026-12-30T19:31:37.647404+00:00",
+      "updatedAt": "2026-12-31T06:21:13.034402+00:00",
       "stale": false,
       "games": [
         {
@@ -60745,7 +60745,7 @@
     },
     "LSU": {
       "espnId": "99",
-      "updatedAt": "2026-12-30T19:31:35.538264+00:00",
+      "updatedAt": "2026-12-31T06:21:09.130604+00:00",
       "stale": false,
       "games": [
         {
@@ -61200,7 +61200,7 @@
     },
     "LSU New Orleans": {
       "espnId": "2443",
-      "updatedAt": "2026-12-30T19:31:57.985930+00:00",
+      "updatedAt": "2026-12-31T06:21:42.540947+00:00",
       "stale": false,
       "games": [
         {
@@ -61655,7 +61655,7 @@
     },
     "La Salle": {
       "espnId": "2325",
-      "updatedAt": "2026-12-30T19:31:49.389659+00:00",
+      "updatedAt": "2026-12-31T06:21:30.068000+00:00",
       "stale": false,
       "games": [
         {
@@ -61862,11 +61862,11 @@
           "opponentEspnId": "2168",
           "location": "away",
           "venue": "UD Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "66",
+          "opponentScore": "81",
+          "result": "L"
         },
         {
           "id": "401927218",
@@ -62110,7 +62110,7 @@
     },
     "Lafayette": {
       "espnId": "322",
-      "updatedAt": "2026-12-30T19:31:52.052755+00:00",
+      "updatedAt": "2026-12-31T06:21:34.575862+00:00",
       "stale": false,
       "games": [
         {
@@ -62317,11 +62317,11 @@
           "opponentEspnId": "2426",
           "location": "away",
           "venue": "Alumni Hall (Navy)",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "67",
+          "opponentScore": "69",
+          "result": "L"
         },
         {
           "id": "401920781",
@@ -62565,7 +62565,7 @@
     },
     "Lamar": {
       "espnId": "2320",
-      "updatedAt": "2026-12-30T19:31:45.640782+00:00",
+      "updatedAt": "2026-12-31T06:21:25.638147+00:00",
       "stale": false,
       "games": [
         {
@@ -63020,7 +63020,7 @@
     },
     "Le Moyne": {
       "espnId": "2330",
-      "updatedAt": "2026-12-30T19:31:55.184301+00:00",
+      "updatedAt": "2026-12-31T06:21:36.581520+00:00",
       "stale": false,
       "games": [
         {
@@ -63475,7 +63475,7 @@
     },
     "Lehigh": {
       "espnId": "2329",
-      "updatedAt": "2026-12-30T19:31:51.019352+00:00",
+      "updatedAt": "2026-12-31T06:21:32.287779+00:00",
       "stale": false,
       "games": [
         {
@@ -63668,11 +63668,11 @@
           "opponentEspnId": "44",
           "location": "home",
           "venue": "Stabler Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "68",
+          "opponentScore": "78",
+          "result": "L"
         },
         {
           "id": "401923405",
@@ -63916,7 +63916,7 @@
     },
     "Liberty": {
       "espnId": "2335",
-      "updatedAt": "2026-12-30T19:31:41.412114+00:00",
+      "updatedAt": "2026-12-31T06:21:19.495828+00:00",
       "stale": false,
       "games": [
         {
@@ -64371,7 +64371,7 @@
     },
     "Lindenwood": {
       "espnId": "2815",
-      "updatedAt": "2026-12-30T19:31:52.025999+00:00",
+      "updatedAt": "2026-12-31T06:21:33.583223+00:00",
       "stale": false,
       "games": [
         {
@@ -64592,11 +64592,11 @@
           "opponentEspnId": "2565",
           "location": "away",
           "venue": "First Community Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 9:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "62",
+          "opponentScore": "74",
+          "result": "L"
         },
         {
           "id": "401911564",
@@ -64812,7 +64812,7 @@
     },
     "Lipscomb": {
       "espnId": "288",
-      "updatedAt": "2026-12-30T19:31:55.057750+00:00",
+      "updatedAt": "2026-12-31T06:21:37.616150+00:00",
       "stale": false,
       "games": [
         {
@@ -65267,7 +65267,7 @@
     },
     "Little Rock": {
       "espnId": "2031",
-      "updatedAt": "2026-12-30T19:31:52.768328+00:00",
+      "updatedAt": "2026-12-31T06:21:35.035444+00:00",
       "stale": false,
       "games": [
         {
@@ -65474,11 +65474,11 @@
           "opponentEspnId": "56",
           "location": "home",
           "venue": "Jack Stephens Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final/OT",
+          "teamScore": "90",
+          "opponentScore": "88",
+          "result": "W"
         },
         {
           "id": "401922217",
@@ -65722,7 +65722,7 @@
     },
     "Long Beach State": {
       "espnId": "299",
-      "updatedAt": "2026-12-30T19:31:52.040216+00:00",
+      "updatedAt": "2026-12-31T06:21:34.264510+00:00",
       "stale": false,
       "games": [
         {
@@ -66177,7 +66177,7 @@
     },
     "Long Island University": {
       "espnId": "112358",
-      "updatedAt": "2026-12-30T19:31:56.206836+00:00",
+      "updatedAt": "2026-12-31T06:21:40.903245+00:00",
       "stale": false,
       "games": [
         {
@@ -66618,7 +66618,7 @@
     },
     "Longwood": {
       "espnId": "2344",
-      "updatedAt": "2026-12-30T19:31:48.297588+00:00",
+      "updatedAt": "2026-12-31T06:21:28.961743+00:00",
       "stale": false,
       "games": [
         {
@@ -67073,7 +67073,7 @@
     },
     "Louisiana": {
       "espnId": "309",
-      "updatedAt": "2026-12-30T19:31:51.325702+00:00",
+      "updatedAt": "2026-12-31T06:21:32.876888+00:00",
       "stale": false,
       "games": [
         {
@@ -67500,7 +67500,7 @@
     },
     "Louisiana Tech": {
       "espnId": "2348",
-      "updatedAt": "2026-12-30T19:31:44.895395+00:00",
+      "updatedAt": "2026-12-31T06:21:24.386698+00:00",
       "stale": false,
       "games": [
         {
@@ -67941,7 +67941,7 @@
     },
     "Louisville": {
       "espnId": "97",
-      "updatedAt": "2026-12-30T19:31:38.236749+00:00",
+      "updatedAt": "2026-12-31T06:21:14.265902+00:00",
       "stale": false,
       "games": [
         {
@@ -68134,11 +68134,11 @@
           "opponentEspnId": "259",
           "location": "away",
           "venue": "Cassell Coliseum",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "84",
+          "opponentScore": "80",
+          "result": "W"
         },
         {
           "id": "401918101",
@@ -68396,7 +68396,7 @@
     },
     "Loyola Chicago": {
       "espnId": "2350",
-      "updatedAt": "2026-12-30T19:31:42.495291+00:00",
+      "updatedAt": "2026-12-31T06:21:21.111160+00:00",
       "stale": false,
       "games": [
         {
@@ -68589,11 +68589,11 @@
           "opponentEspnId": "45",
           "location": "home",
           "venue": "Gentile Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final/2OT",
+          "teamScore": "93",
+          "opponentScore": "98",
+          "result": "L"
         },
         {
           "id": "401927220",
@@ -68837,7 +68837,7 @@
     },
     "Loyola Maryland": {
       "espnId": "2352",
-      "updatedAt": "2026-12-30T19:31:56.999542+00:00",
+      "updatedAt": "2026-12-31T06:21:40.823020+00:00",
       "stale": false,
       "games": [
         {
@@ -69030,11 +69030,11 @@
           "opponentEspnId": "104",
           "location": "home",
           "venue": "Reitz Arena",
-          "status": "in-progress",
-          "statusLabel": "6:36 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "70",
+          "opponentScore": "77",
+          "result": "L"
         },
         {
           "id": "401921272",
@@ -69278,7 +69278,7 @@
     },
     "Loyola Marymount": {
       "espnId": "2351",
-      "updatedAt": "2026-12-30T19:31:50.385679+00:00",
+      "updatedAt": "2026-12-31T06:21:30.286954+00:00",
       "stale": false,
       "games": [
         {
@@ -69733,7 +69733,7 @@
     },
     "Maine": {
       "espnId": "311",
-      "updatedAt": "2026-12-30T19:31:56.193164+00:00",
+      "updatedAt": "2026-12-31T06:21:40.323396+00:00",
       "stale": false,
       "games": [
         {
@@ -70188,7 +70188,7 @@
     },
     "Manhattan": {
       "espnId": "2363",
-      "updatedAt": "2026-12-30T19:31:51.177542+00:00",
+      "updatedAt": "2026-12-31T06:21:33.007644+00:00",
       "stale": false,
       "games": [
         {
@@ -70643,7 +70643,7 @@
     },
     "Marist": {
       "espnId": "2368",
-      "updatedAt": "2026-12-30T19:31:53.806833+00:00",
+      "updatedAt": "2026-12-31T06:21:37.741675+00:00",
       "stale": false,
       "games": [
         {
@@ -71070,7 +71070,7 @@
     },
     "Marquette": {
       "espnId": "269",
-      "updatedAt": "2026-12-30T19:31:36.463829+00:00",
+      "updatedAt": "2026-12-31T06:21:10.360966+00:00",
       "stale": false,
       "games": [
         {
@@ -71525,7 +71525,7 @@
     },
     "Marshall": {
       "espnId": "276",
-      "updatedAt": "2026-12-30T19:31:44.292901+00:00",
+      "updatedAt": "2026-12-31T06:21:23.727079+00:00",
       "stale": false,
       "games": [
         {
@@ -71952,7 +71952,7 @@
     },
     "Maryland": {
       "espnId": "120",
-      "updatedAt": "2026-12-30T19:31:42.743693+00:00",
+      "updatedAt": "2026-12-31T06:21:21.132132+00:00",
       "stale": false,
       "games": [
         {
@@ -72407,7 +72407,7 @@
     },
     "Maryland Eastern Shore": {
       "espnId": "2379",
-      "updatedAt": "2026-12-30T19:31:57.819275+00:00",
+      "updatedAt": "2026-12-31T06:21:42.267303+00:00",
       "stale": false,
       "games": [
         {
@@ -72848,7 +72848,7 @@
     },
     "Massachusetts": {
       "espnId": "113",
-      "updatedAt": "2026-12-30T19:31:45.497413+00:00",
+      "updatedAt": "2026-12-31T06:21:25.049858+00:00",
       "stale": false,
       "games": [
         {
@@ -73027,11 +73027,11 @@
           "opponentEspnId": "2006",
           "location": "home",
           "venue": "Mullins Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "70",
+          "opponentScore": "81",
+          "result": "L"
         },
         {
           "id": "401911069",
@@ -73289,7 +73289,7 @@
     },
     "McNeese": {
       "espnId": "2377",
-      "updatedAt": "2026-12-30T19:31:40.478392+00:00",
+      "updatedAt": "2026-12-31T06:21:18.199124+00:00",
       "stale": false,
       "games": [
         {
@@ -73730,7 +73730,7 @@
     },
     "Memphis": {
       "espnId": "235",
-      "updatedAt": "2026-12-30T19:31:40.234464+00:00",
+      "updatedAt": "2026-12-31T06:21:17.741855+00:00",
       "stale": false,
       "games": [
         {
@@ -73923,11 +73923,11 @@
           "opponentEspnId": "151",
           "location": "home",
           "venue": "FedExForum",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 9:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "89",
+          "opponentScore": "73",
+          "result": "W"
         },
         {
           "id": "401927641",
@@ -74185,7 +74185,7 @@
     },
     "Mercer": {
       "espnId": "2382",
-      "updatedAt": "2026-12-30T19:31:47.178447+00:00",
+      "updatedAt": "2026-12-31T06:21:27.529909+00:00",
       "stale": false,
       "games": [
         {
@@ -74406,11 +74406,11 @@
           "opponentEspnId": "2193",
           "location": "home",
           "venue": "Hawkins Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "80",
+          "opponentScore": "82",
+          "result": "L"
         },
         {
           "id": "401911846",
@@ -74640,7 +74640,7 @@
     },
     "Mercyhurst": {
       "espnId": "2385",
-      "updatedAt": "2026-12-30T19:31:51.752107+00:00",
+      "updatedAt": "2026-12-31T06:21:33.761763+00:00",
       "stale": false,
       "games": [
         {
@@ -75095,7 +75095,7 @@
     },
     "Merrimack": {
       "espnId": "2771",
-      "updatedAt": "2026-12-30T19:31:50.045138+00:00",
+      "updatedAt": "2026-12-31T06:21:30.336259+00:00",
       "stale": false,
       "games": [
         {
@@ -75536,7 +75536,7 @@
     },
     "Miami": {
       "espnId": "2390",
-      "updatedAt": "2026-12-30T19:31:35.751844+00:00",
+      "updatedAt": "2026-12-31T06:21:08.627487+00:00",
       "stale": false,
       "games": [
         {
@@ -75991,7 +75991,7 @@
     },
     "Miami (OH)": {
       "espnId": "193",
-      "updatedAt": "2026-12-30T19:31:41.153781+00:00",
+      "updatedAt": "2026-12-31T06:21:18.536667+00:00",
       "stale": false,
       "games": [
         {
@@ -76432,7 +76432,7 @@
     },
     "Michigan": {
       "espnId": "130",
-      "updatedAt": "2026-12-30T19:31:40.371991+00:00",
+      "updatedAt": "2026-12-31T06:21:16.491869+00:00",
       "stale": false,
       "games": [
         {
@@ -76887,7 +76887,7 @@
     },
     "Michigan State": {
       "espnId": "127",
-      "updatedAt": "2026-12-30T19:31:36.733066+00:00",
+      "updatedAt": "2026-12-31T06:21:09.963662+00:00",
       "stale": false,
       "games": [
         {
@@ -77342,7 +77342,7 @@
     },
     "Middle Tennessee": {
       "espnId": "2393",
-      "updatedAt": "2026-12-30T19:31:45.361175+00:00",
+      "updatedAt": "2026-12-31T06:21:24.975866+00:00",
       "stale": false,
       "games": [
         {
@@ -77797,7 +77797,7 @@
     },
     "Milwaukee": {
       "espnId": "270",
-      "updatedAt": "2026-12-30T19:31:54.611174+00:00",
+      "updatedAt": "2026-12-31T06:21:37.183726+00:00",
       "stale": false,
       "games": [
         {
@@ -78004,11 +78004,11 @@
           "opponentEspnId": "2174",
           "location": "away",
           "venue": "Calihan Hall",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "86",
+          "opponentScore": "80",
+          "result": "W"
         },
         {
           "id": "401919221",
@@ -78252,7 +78252,7 @@
     },
     "Minnesota": {
       "espnId": "135",
-      "updatedAt": "2026-12-30T19:31:37.973240+00:00",
+      "updatedAt": "2026-12-31T06:21:12.839177+00:00",
       "stale": false,
       "games": [
         {
@@ -78707,7 +78707,7 @@
     },
     "Mississippi State": {
       "espnId": "344",
-      "updatedAt": "2026-12-30T19:31:37.791612+00:00",
+      "updatedAt": "2026-12-31T06:21:12.984705+00:00",
       "stale": false,
       "games": [
         {
@@ -79162,7 +79162,7 @@
     },
     "Mississippi Valley State": {
       "espnId": "2400",
-      "updatedAt": "2026-12-30T19:31:57.364552+00:00",
+      "updatedAt": "2026-12-31T06:21:41.417566+00:00",
       "stale": false,
       "games": [
         {
@@ -79631,7 +79631,7 @@
     },
     "Missouri": {
       "espnId": "142",
-      "updatedAt": "2026-12-30T19:31:39.419426+00:00",
+      "updatedAt": "2026-12-31T06:21:17.228715+00:00",
       "stale": false,
       "games": [
         {
@@ -80086,7 +80086,7 @@
     },
     "Missouri State": {
       "espnId": "2623",
-      "updatedAt": "2026-12-30T19:31:53.882449+00:00",
+      "updatedAt": "2026-12-31T06:21:36.168113+00:00",
       "stale": false,
       "games": [
         {
@@ -80513,7 +80513,7 @@
     },
     "Monmouth": {
       "espnId": "2405",
-      "updatedAt": "2026-12-30T19:31:54.769814+00:00",
+      "updatedAt": "2026-12-31T06:21:37.355860+00:00",
       "stale": false,
       "games": [
         {
@@ -80968,7 +80968,7 @@
     },
     "Montana": {
       "espnId": "149",
-      "updatedAt": "2026-12-30T19:31:50.611908+00:00",
+      "updatedAt": "2026-12-31T06:21:31.618483+00:00",
       "stale": false,
       "games": [
         {
@@ -81423,7 +81423,7 @@
     },
     "Montana State": {
       "espnId": "147",
-      "updatedAt": "2026-12-30T19:31:42.302843+00:00",
+      "updatedAt": "2026-12-31T06:21:20.792381+00:00",
       "stale": false,
       "games": [
         {
@@ -81878,7 +81878,7 @@
     },
     "Morehead State": {
       "espnId": "2413",
-      "updatedAt": "2026-12-30T19:31:51.857283+00:00",
+      "updatedAt": "2026-12-31T06:21:33.788938+00:00",
       "stale": false,
       "games": [
         {
@@ -82099,11 +82099,11 @@
           "opponentEspnId": "2630",
           "location": "away",
           "venue": "Kathleen and Tom Elam Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 9:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "67",
+          "opponentScore": "84",
+          "result": "L"
         },
         {
           "id": "401920971",
@@ -82333,7 +82333,7 @@
     },
     "Morgan State": {
       "espnId": "2415",
-      "updatedAt": "2026-12-30T19:31:57.642204+00:00",
+      "updatedAt": "2026-12-31T06:21:41.851325+00:00",
       "stale": false,
       "games": [
         {
@@ -82746,7 +82746,7 @@
     },
     "Mount St. Mary's": {
       "espnId": "116",
-      "updatedAt": "2026-12-30T19:31:56.884651+00:00",
+      "updatedAt": "2026-12-31T06:21:40.434681+00:00",
       "stale": false,
       "games": [
         {
@@ -83187,7 +83187,7 @@
     },
     "Murray State": {
       "espnId": "93",
-      "updatedAt": "2026-12-30T19:31:37.012598+00:00",
+      "updatedAt": "2026-12-31T06:21:10.868545+00:00",
       "stale": false,
       "games": [
         {
@@ -83642,7 +83642,7 @@
     },
     "NC State": {
       "espnId": "152",
-      "updatedAt": "2026-12-30T19:31:38.083700+00:00",
+      "updatedAt": "2026-12-31T06:21:14.798907+00:00",
       "stale": false,
       "games": [
         {
@@ -84097,7 +84097,7 @@
     },
     "NJIT": {
       "espnId": "2885",
-      "updatedAt": "2026-12-30T19:31:57.204585+00:00",
+      "updatedAt": "2026-12-31T06:21:40.854542+00:00",
       "stale": false,
       "games": [
         {
@@ -84552,7 +84552,7 @@
     },
     "Navy": {
       "espnId": "2426",
-      "updatedAt": "2026-12-30T19:31:54.946948+00:00",
+      "updatedAt": "2026-12-31T06:21:37.868866+00:00",
       "stale": false,
       "games": [
         {
@@ -84759,11 +84759,11 @@
           "opponentEspnId": "322",
           "location": "home",
           "venue": "Alumni Hall (Navy)",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "69",
+          "opponentScore": "67",
+          "result": "W"
         },
         {
           "id": "401921249",
@@ -85007,7 +85007,7 @@
     },
     "Nebraska": {
       "espnId": "158",
-      "updatedAt": "2026-12-30T19:31:35.475679+00:00",
+      "updatedAt": "2026-12-31T06:21:08.578217+00:00",
       "stale": false,
       "games": [
         {
@@ -85200,11 +85200,11 @@
           "opponentEspnId": "2441",
           "location": "home",
           "venue": "Pinnacle Bank Arena",
-          "status": "in-progress",
-          "statusLabel": "4:05 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "93",
+          "opponentScore": "53",
+          "result": "W"
         },
         {
           "id": "401921896",
@@ -85462,7 +85462,7 @@
     },
     "Nevada": {
       "espnId": "2440",
-      "updatedAt": "2026-12-30T19:31:38.499346+00:00",
+      "updatedAt": "2026-12-31T06:21:13.363058+00:00",
       "stale": false,
       "games": [
         {
@@ -85917,7 +85917,7 @@
     },
     "New Hampshire": {
       "espnId": "160",
-      "updatedAt": "2026-12-30T19:31:54.037258+00:00",
+      "updatedAt": "2026-12-31T06:21:38.262466+00:00",
       "stale": false,
       "games": [
         {
@@ -86372,7 +86372,7 @@
     },
     "New Haven": {
       "espnId": "2441",
-      "updatedAt": "2026-12-30T19:31:55.281728+00:00",
+      "updatedAt": "2026-12-31T06:21:38.599701+00:00",
       "stale": false,
       "games": [
         {
@@ -86579,11 +86579,11 @@
           "opponentEspnId": "158",
           "location": "away",
           "venue": "Pinnacle Bank Arena",
-          "status": "in-progress",
-          "statusLabel": "3:53 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "53",
+          "opponentScore": "93",
+          "result": "L"
         },
         {
           "id": "401919835",
@@ -86814,7 +86814,7 @@
     "New Mexico": {
       "espnId": "167",
       "updatedAt": "2026-12-30T19:31:38.916413+00:00",
-      "stale": false,
+      "stale": true,
       "games": [
         {
           "id": "401924894",
@@ -87268,7 +87268,7 @@
     },
     "New Mexico State": {
       "espnId": "166",
-      "updatedAt": "2026-12-30T19:31:48.400625+00:00",
+      "updatedAt": "2026-12-31T06:21:28.485962+00:00",
       "stale": false,
       "games": [
         {
@@ -87715,7 +87715,7 @@
     },
     "Niagara": {
       "espnId": "315",
-      "updatedAt": "2026-12-30T19:31:53.784340+00:00",
+      "updatedAt": "2026-12-31T06:21:35.852999+00:00",
       "stale": false,
       "games": [
         {
@@ -88156,7 +88156,7 @@
     },
     "Nicholls": {
       "espnId": "2447",
-      "updatedAt": "2026-12-30T19:31:56.447596+00:00",
+      "updatedAt": "2026-12-31T06:21:39.366923+00:00",
       "stale": false,
       "games": [
         {
@@ -88611,7 +88611,7 @@
     },
     "Norfolk State": {
       "espnId": "2450",
-      "updatedAt": "2026-12-30T19:31:56.384144+00:00",
+      "updatedAt": "2026-12-31T06:21:39.917526+00:00",
       "stale": false,
       "games": [
         {
@@ -89066,7 +89066,7 @@
     },
     "North Alabama": {
       "espnId": "2453",
-      "updatedAt": "2026-12-30T19:31:51.203886+00:00",
+      "updatedAt": "2026-12-31T06:21:32.841699+00:00",
       "stale": false,
       "games": [
         {
@@ -89521,7 +89521,7 @@
     },
     "North Carolina": {
       "espnId": "153",
-      "updatedAt": "2026-12-30T19:31:39.891711+00:00",
+      "updatedAt": "2026-12-31T06:21:17.377341+00:00",
       "stale": false,
       "games": [
         {
@@ -89714,11 +89714,11 @@
           "opponentEspnId": "25",
           "location": "home",
           "venue": "Dean E. Smith Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "79",
+          "opponentScore": "62",
+          "result": "W"
         },
         {
           "id": "401918107",
@@ -89976,7 +89976,7 @@
     },
     "North Carolina A&T": {
       "espnId": "2448",
-      "updatedAt": "2026-12-30T19:31:49.629250+00:00",
+      "updatedAt": "2026-12-31T06:21:31.052452+00:00",
       "stale": false,
       "games": [
         {
@@ -90417,7 +90417,7 @@
     },
     "North Carolina Central": {
       "espnId": "2428",
-      "updatedAt": "2026-12-30T19:31:57.289863+00:00",
+      "updatedAt": "2026-12-31T06:21:40.987049+00:00",
       "stale": false,
       "games": [
         {
@@ -90844,7 +90844,7 @@
     },
     "North Dakota": {
       "espnId": "155",
-      "updatedAt": "2026-12-30T19:31:53.004053+00:00",
+      "updatedAt": "2026-12-31T06:21:34.863202+00:00",
       "stale": false,
       "games": [
         {
@@ -91079,11 +91079,11 @@
           "opponentEspnId": "2399",
           "location": "home",
           "venue": "Betty Engelstad Sioux Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 9:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "129",
+          "opponentScore": "68",
+          "result": "W"
         },
         {
           "id": "401924917",
@@ -91299,7 +91299,7 @@
     },
     "North Dakota State": {
       "espnId": "2449",
-      "updatedAt": "2026-12-30T19:31:54.164035+00:00",
+      "updatedAt": "2026-12-31T06:21:36.541814+00:00",
       "stale": false,
       "games": [
         {
@@ -91754,7 +91754,7 @@
     },
     "North Florida": {
       "espnId": "2454",
-      "updatedAt": "2026-12-30T19:31:47.236595+00:00",
+      "updatedAt": "2026-12-31T06:21:31.395508+00:00",
       "stale": false,
       "games": [
         {
@@ -92209,7 +92209,7 @@
     },
     "North Texas": {
       "espnId": "249",
-      "updatedAt": "2026-12-30T19:31:44.367359+00:00",
+      "updatedAt": "2026-12-31T06:21:23.766303+00:00",
       "stale": false,
       "games": [
         {
@@ -92664,7 +92664,7 @@
     },
     "Northeastern": {
       "espnId": "111",
-      "updatedAt": "2026-12-30T19:31:50.280736+00:00",
+      "updatedAt": "2026-12-31T06:21:31.078639+00:00",
       "stale": false,
       "games": [
         {
@@ -93119,7 +93119,7 @@
     },
     "Northern Arizona": {
       "espnId": "2464",
-      "updatedAt": "2026-12-30T19:31:47.884152+00:00",
+      "updatedAt": "2026-12-31T06:21:27.815479+00:00",
       "stale": false,
       "games": [
         {
@@ -93574,7 +93574,7 @@
     },
     "Northern Colorado": {
       "espnId": "2458",
-      "updatedAt": "2026-12-30T19:31:51.517760+00:00",
+      "updatedAt": "2026-12-31T06:21:33.210316+00:00",
       "stale": false,
       "games": [
         {
@@ -94029,7 +94029,7 @@
     },
     "Northern Illinois": {
       "espnId": "2459",
-      "updatedAt": "2026-12-30T19:31:43.759146+00:00",
+      "updatedAt": "2026-12-31T06:21:22.861412+00:00",
       "stale": false,
       "games": [
         {
@@ -94236,11 +94236,11 @@
           "opponentEspnId": "2754",
           "location": "away",
           "venue": "Zidian Family Arena at Beeghly Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "77",
+          "opponentScore": "74",
+          "result": "W"
         },
         {
           "id": "401919222",
@@ -94484,7 +94484,7 @@
     },
     "Northern Iowa": {
       "espnId": "2460",
-      "updatedAt": "2026-12-30T19:31:50.985464+00:00",
+      "updatedAt": "2026-12-31T06:21:31.322622+00:00",
       "stale": false,
       "games": [
         {
@@ -94939,7 +94939,7 @@
     },
     "Northern Kentucky": {
       "espnId": "94",
-      "updatedAt": "2026-12-30T19:31:51.511198+00:00",
+      "updatedAt": "2026-12-31T06:21:33.123225+00:00",
       "stale": false,
       "games": [
         {
@@ -95146,11 +95146,11 @@
           "opponentEspnId": "85",
           "location": "home",
           "venue": "Truist Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "78",
+          "opponentScore": "79",
+          "result": "L"
         },
         {
           "id": "401919224",
@@ -95394,7 +95394,7 @@
     },
     "Northwestern": {
       "espnId": "77",
-      "updatedAt": "2026-12-30T19:31:47.023458+00:00",
+      "updatedAt": "2026-12-31T06:21:26.021723+00:00",
       "stale": false,
       "games": [
         {
@@ -95849,7 +95849,7 @@
     },
     "Northwestern State": {
       "espnId": "2466",
-      "updatedAt": "2026-12-30T19:31:46.597479+00:00",
+      "updatedAt": "2026-12-31T06:21:25.312913+00:00",
       "stale": false,
       "games": [
         {
@@ -96304,7 +96304,7 @@
     },
     "Notre Dame": {
       "espnId": "87",
-      "updatedAt": "2026-12-30T19:31:38.001355+00:00",
+      "updatedAt": "2026-12-31T06:21:12.548996+00:00",
       "stale": false,
       "games": [
         {
@@ -96511,11 +96511,11 @@
           "opponentEspnId": "24",
           "location": "home",
           "venue": "Purcell Pavilion",
-          "status": "in-progress",
-          "statusLabel": "6:22 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "60",
+          "opponentScore": "49",
+          "result": "W"
         },
         {
           "id": "401918116",
@@ -96759,7 +96759,7 @@
     },
     "Oakland": {
       "espnId": "2473",
-      "updatedAt": "2026-12-30T19:31:57.073458+00:00",
+      "updatedAt": "2026-12-31T06:21:40.319748+00:00",
       "stale": false,
       "games": [
         {
@@ -96966,11 +96966,11 @@
           "opponentEspnId": "2739",
           "location": "home",
           "venue": "OU Credit Union O'rena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "72",
+          "opponentScore": "57",
+          "result": "W"
         },
         {
           "id": "401919221",
@@ -97214,7 +97214,7 @@
     },
     "Ohio": {
       "espnId": "195",
-      "updatedAt": "2026-12-30T19:31:42.858899+00:00",
+      "updatedAt": "2026-12-31T06:21:21.407942+00:00",
       "stale": false,
       "games": [
         {
@@ -97655,7 +97655,7 @@
     },
     "Ohio State": {
       "espnId": "194",
-      "updatedAt": "2026-12-30T19:31:40.060468+00:00",
+      "updatedAt": "2026-12-31T06:21:17.168223+00:00",
       "stale": false,
       "games": [
         {
@@ -97862,11 +97862,11 @@
           "opponentEspnId": "2483",
           "location": "home",
           "venue": "Schottenstein Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "94",
+          "opponentScore": "76",
+          "result": "W"
         },
         {
           "id": "401921893",
@@ -98110,7 +98110,7 @@
     },
     "Oklahoma": {
       "espnId": "201",
-      "updatedAt": "2026-12-30T19:31:41.336479+00:00",
+      "updatedAt": "2026-12-31T06:21:19.644762+00:00",
       "stale": false,
       "games": [
         {
@@ -98565,7 +98565,7 @@
     },
     "Oklahoma State": {
       "espnId": "197",
-      "updatedAt": "2026-12-30T19:31:36.598023+00:00",
+      "updatedAt": "2026-12-31T06:21:10.772529+00:00",
       "stale": false,
       "games": [
         {
@@ -99020,7 +99020,7 @@
     },
     "Old Dominion": {
       "espnId": "295",
-      "updatedAt": "2026-12-30T19:31:42.002740+00:00",
+      "updatedAt": "2026-12-31T06:21:20.637138+00:00",
       "stale": false,
       "games": [
         {
@@ -99461,7 +99461,7 @@
     },
     "Ole Miss": {
       "espnId": "145",
-      "updatedAt": "2026-12-30T19:31:35.264971+00:00",
+      "updatedAt": "2026-12-31T06:21:08.130392+00:00",
       "stale": false,
       "games": [
         {
@@ -99916,7 +99916,7 @@
     },
     "Omaha": {
       "espnId": "2437",
-      "updatedAt": "2026-12-30T19:31:52.802194+00:00",
+      "updatedAt": "2026-12-31T06:21:36.033777+00:00",
       "stale": false,
       "games": [
         {
@@ -100357,7 +100357,7 @@
     },
     "Oral Roberts": {
       "espnId": "198",
-      "updatedAt": "2026-12-30T19:31:46.271103+00:00",
+      "updatedAt": "2026-12-31T06:21:26.175689+00:00",
       "stale": false,
       "games": [
         {
@@ -100784,7 +100784,7 @@
     },
     "Oregon": {
       "espnId": "2483",
-      "updatedAt": "2026-12-30T19:31:40.987839+00:00",
+      "updatedAt": "2026-12-31T06:21:19.390606+00:00",
       "stale": false,
       "games": [
         {
@@ -100991,11 +100991,11 @@
           "opponentEspnId": "194",
           "location": "away",
           "venue": "Schottenstein Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "76",
+          "opponentScore": "94",
+          "result": "L"
         },
         {
           "id": "401921897",
@@ -101253,7 +101253,7 @@
     },
     "Oregon State": {
       "espnId": "204",
-      "updatedAt": "2026-12-30T19:31:39.265952+00:00",
+      "updatedAt": "2026-12-31T06:21:15.962975+00:00",
       "stale": false,
       "games": [
         {
@@ -101474,11 +101474,11 @@
           "opponentEspnId": "2848",
           "location": "home",
           "venue": "Gill Coliseum",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 10:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "109",
+          "opponentScore": "50",
+          "result": "W"
         },
         {
           "id": "401927757",
@@ -101708,7 +101708,7 @@
     },
     "Pacific": {
       "espnId": "279",
-      "updatedAt": "2026-12-30T19:31:44.559317+00:00",
+      "updatedAt": "2026-12-31T06:21:24.730232+00:00",
       "stale": false,
       "games": [
         {
@@ -102177,7 +102177,7 @@
     },
     "Penn State": {
       "espnId": "213",
-      "updatedAt": "2026-12-30T19:31:43.365191+00:00",
+      "updatedAt": "2026-12-31T06:21:22.104687+00:00",
       "stale": false,
       "games": [
         {
@@ -102632,7 +102632,7 @@
     },
     "Pennsylvania": {
       "espnId": "219",
-      "updatedAt": "2026-12-30T19:31:43.356447+00:00",
+      "updatedAt": "2026-12-31T06:21:23.871496+00:00",
       "stale": false,
       "games": [
         {
@@ -103045,7 +103045,7 @@
     },
     "Pepperdine": {
       "espnId": "2492",
-      "updatedAt": "2026-12-30T19:31:43.040111+00:00",
+      "updatedAt": "2026-12-31T06:21:22.542002+00:00",
       "stale": false,
       "games": [
         {
@@ -103514,7 +103514,7 @@
     },
     "Pittsburgh": {
       "espnId": "221",
-      "updatedAt": "2026-12-30T19:31:36.504598+00:00",
+      "updatedAt": "2026-12-31T06:21:11.289985+00:00",
       "stale": false,
       "games": [
         {
@@ -103969,7 +103969,7 @@
     },
     "Portland": {
       "espnId": "2501",
-      "updatedAt": "2026-12-30T19:31:50.155528+00:00",
+      "updatedAt": "2026-12-31T06:21:31.224171+00:00",
       "stale": false,
       "games": [
         {
@@ -104424,7 +104424,7 @@
     },
     "Portland State": {
       "espnId": "2502",
-      "updatedAt": "2026-12-30T19:31:43.604978+00:00",
+      "updatedAt": "2026-12-31T06:21:22.442168+00:00",
       "stale": false,
       "games": [
         {
@@ -104879,7 +104879,7 @@
     },
     "Prairie View A&M": {
       "espnId": "2504",
-      "updatedAt": "2026-12-30T19:31:54.316454+00:00",
+      "updatedAt": "2026-12-31T06:21:37.464028+00:00",
       "stale": false,
       "games": [
         {
@@ -105334,7 +105334,7 @@
     },
     "Presbyterian": {
       "espnId": "2506",
-      "updatedAt": "2026-12-30T19:31:48.976524+00:00",
+      "updatedAt": "2026-12-31T06:21:29.214896+00:00",
       "stale": false,
       "games": [
         {
@@ -105775,7 +105775,7 @@
     },
     "Princeton": {
       "espnId": "163",
-      "updatedAt": "2026-12-30T19:31:45.633644+00:00",
+      "updatedAt": "2026-12-31T06:21:25.808462+00:00",
       "stale": false,
       "games": [
         {
@@ -106188,7 +106188,7 @@
     },
     "Providence": {
       "espnId": "2507",
-      "updatedAt": "2026-12-30T19:31:40.572237+00:00",
+      "updatedAt": "2026-12-31T06:21:18.741090+00:00",
       "stale": false,
       "games": [
         {
@@ -106395,11 +106395,11 @@
           "opponentEspnId": "2599",
           "location": "home",
           "venue": "Amica Mutual Pavilion",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "79",
+          "opponentScore": "58",
+          "result": "W"
         },
         {
           "id": "401920584",
@@ -106644,7 +106644,7 @@
     "Purdue": {
       "espnId": "2509",
       "updatedAt": "2026-12-30T19:31:40.105124+00:00",
-      "stale": false,
+      "stale": true,
       "games": [
         {
           "id": "401921704",
@@ -107098,7 +107098,7 @@
     },
     "Purdue Fort Wayne": {
       "espnId": "2870",
-      "updatedAt": "2026-12-30T19:31:54.194547+00:00",
+      "updatedAt": "2026-12-31T06:21:36.278800+00:00",
       "stale": false,
       "games": [
         {
@@ -107305,11 +107305,11 @@
           "opponentEspnId": "2523",
           "location": "home",
           "venue": "Memorial Coliseum (IN)",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "59",
+          "opponentScore": "65",
+          "result": "L"
         },
         {
           "id": "401919223",
@@ -107553,7 +107553,7 @@
     },
     "Queens University": {
       "espnId": "2511",
-      "updatedAt": "2026-12-30T19:31:48.352154+00:00",
+      "updatedAt": "2026-12-31T06:21:26.825209+00:00",
       "stale": false,
       "games": [
         {
@@ -108008,7 +108008,7 @@
     },
     "Quinnipiac": {
       "espnId": "2514",
-      "updatedAt": "2026-12-30T19:31:55.973986+00:00",
+      "updatedAt": "2026-12-31T06:21:38.657349+00:00",
       "stale": false,
       "games": [
         {
@@ -108449,7 +108449,7 @@
     },
     "Radford": {
       "espnId": "2515",
-      "updatedAt": "2026-12-30T19:31:48.934099+00:00",
+      "updatedAt": "2026-12-31T06:21:30.853163+00:00",
       "stale": false,
       "games": [
         {
@@ -108904,7 +108904,7 @@
     },
     "Rhode Island": {
       "espnId": "227",
-      "updatedAt": "2026-12-30T19:31:41.592038+00:00",
+      "updatedAt": "2026-12-31T06:21:20.088022+00:00",
       "stale": false,
       "games": [
         {
@@ -109097,11 +109097,11 @@
           "opponentEspnId": "2603",
           "location": "away",
           "venue": "Michael J. Hagan '85 Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "62",
+          "opponentScore": "75",
+          "result": "L"
         },
         {
           "id": "401927219",
@@ -109345,7 +109345,7 @@
     },
     "Rice": {
       "espnId": "242",
-      "updatedAt": "2026-12-30T19:31:44.519431+00:00",
+      "updatedAt": "2026-12-31T06:21:24.299888+00:00",
       "stale": false,
       "games": [
         {
@@ -109552,11 +109552,11 @@
           "opponentEspnId": "218",
           "location": "home",
           "venue": "Tudor Fieldhouse",
-          "status": "in-progress",
-          "statusLabel": "7:04 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "60",
+          "opponentScore": "59",
+          "result": "W"
         },
         {
           "id": "401927642",
@@ -109800,7 +109800,7 @@
     },
     "Richmond": {
       "espnId": "257",
-      "updatedAt": "2026-12-30T19:31:43.219077+00:00",
+      "updatedAt": "2026-12-31T06:21:22.097245+00:00",
       "stale": false,
       "games": [
         {
@@ -110007,11 +110007,11 @@
           "opponentEspnId": "2244",
           "location": "away",
           "venue": "EagleBank Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "74",
+          "opponentScore": "87",
+          "result": "L"
         },
         {
           "id": "401927220",
@@ -110255,7 +110255,7 @@
     },
     "Rider": {
       "espnId": "2520",
-      "updatedAt": "2026-12-30T19:31:57.640724+00:00",
+      "updatedAt": "2026-12-31T06:21:42.324278+00:00",
       "stale": false,
       "games": [
         {
@@ -110696,7 +110696,7 @@
     },
     "Robert Morris": {
       "espnId": "2523",
-      "updatedAt": "2026-12-30T19:31:57.636330+00:00",
+      "updatedAt": "2026-12-31T06:21:41.613638+00:00",
       "stale": false,
       "games": [
         {
@@ -110903,11 +110903,11 @@
           "opponentEspnId": "2870",
           "location": "away",
           "venue": "Memorial Coliseum (IN)",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "65",
+          "opponentScore": "59",
+          "result": "W"
         },
         {
           "id": "401919222",
@@ -111151,7 +111151,7 @@
     },
     "Rutgers": {
       "espnId": "164",
-      "updatedAt": "2026-12-30T19:31:38.905237+00:00",
+      "updatedAt": "2026-12-31T06:21:12.890860+00:00",
       "stale": false,
       "games": [
         {
@@ -111606,7 +111606,7 @@
     },
     "SE Louisiana": {
       "espnId": "2545",
-      "updatedAt": "2026-12-30T19:31:53.588401+00:00",
+      "updatedAt": "2026-12-31T06:21:35.715252+00:00",
       "stale": false,
       "games": [
         {
@@ -112075,7 +112075,7 @@
     },
     "SIU Edwardsville": {
       "espnId": "2565",
-      "updatedAt": "2026-12-30T19:31:50.820688+00:00",
+      "updatedAt": "2026-12-31T06:21:32.153084+00:00",
       "stale": false,
       "games": [
         {
@@ -112296,11 +112296,11 @@
           "opponentEspnId": "2815",
           "location": "home",
           "venue": "First Community Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 9:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "74",
+          "opponentScore": "62",
+          "result": "W"
         },
         {
           "id": "401911689",
@@ -112516,7 +112516,7 @@
     },
     "SMU": {
       "espnId": "2567",
-      "updatedAt": "2026-12-30T19:31:37.176734+00:00",
+      "updatedAt": "2026-12-31T06:21:11.894360+00:00",
       "stale": false,
       "games": [
         {
@@ -112971,7 +112971,7 @@
     },
     "Sacramento State": {
       "espnId": "16",
-      "updatedAt": "2026-12-30T19:31:50.853908+00:00",
+      "updatedAt": "2026-12-31T06:21:31.874286+00:00",
       "stale": false,
       "games": [
         {
@@ -113412,7 +113412,7 @@
     },
     "Sacred Heart": {
       "espnId": "2529",
-      "updatedAt": "2026-12-30T19:31:55.971692+00:00",
+      "updatedAt": "2026-12-31T06:21:39.025430+00:00",
       "stale": false,
       "games": [
         {
@@ -113867,7 +113867,7 @@
     },
     "Saint Joseph's": {
       "espnId": "2603",
-      "updatedAt": "2026-12-30T19:31:40.269716+00:00",
+      "updatedAt": "2026-12-31T06:21:18.309031+00:00",
       "stale": false,
       "games": [
         {
@@ -114060,11 +114060,11 @@
           "opponentEspnId": "227",
           "location": "home",
           "venue": "Michael J. Hagan '85 Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "75",
+          "opponentScore": "62",
+          "result": "W"
         },
         {
           "id": "401927221",
@@ -114308,7 +114308,7 @@
     },
     "Saint Louis": {
       "espnId": "139",
-      "updatedAt": "2026-12-30T19:31:39.204292+00:00",
+      "updatedAt": "2026-12-31T06:21:16.337396+00:00",
       "stale": false,
       "games": [
         {
@@ -114515,11 +114515,11 @@
           "opponentEspnId": "2230",
           "location": "away",
           "venue": "Rose Hill Gym",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "82",
+          "opponentScore": "91",
+          "result": "L"
         },
         {
           "id": "401927222",
@@ -114763,7 +114763,7 @@
     },
     "Saint Mary's": {
       "espnId": "2608",
-      "updatedAt": "2026-12-30T19:31:39.062446+00:00",
+      "updatedAt": "2026-12-31T06:21:15.938843+00:00",
       "stale": false,
       "games": [
         {
@@ -115218,7 +115218,7 @@
     },
     "Saint Peter's": {
       "espnId": "2612",
-      "updatedAt": "2026-12-30T19:31:55.535196+00:00",
+      "updatedAt": "2026-12-31T06:21:37.860256+00:00",
       "stale": false,
       "games": [
         {
@@ -115645,7 +115645,7 @@
     },
     "Sam Houston": {
       "espnId": "2534",
-      "updatedAt": "2026-12-30T19:31:43.408735+00:00",
+      "updatedAt": "2026-12-31T06:21:22.323388+00:00",
       "stale": false,
       "games": [
         {
@@ -116100,7 +116100,7 @@
     },
     "Samford": {
       "espnId": "2535",
-      "updatedAt": "2026-12-30T19:31:46.076914+00:00",
+      "updatedAt": "2026-12-31T06:21:26.222430+00:00",
       "stale": false,
       "games": [
         {
@@ -116307,11 +116307,11 @@
           "opponentEspnId": "2157",
           "location": "home",
           "venue": "Pete Hanna Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "108",
+          "opponentScore": "79",
+          "result": "W"
         },
         {
           "id": "401911840",
@@ -116555,7 +116555,7 @@
     },
     "San Diego": {
       "espnId": "301",
-      "updatedAt": "2026-12-30T19:31:42.163021+00:00",
+      "updatedAt": "2026-12-31T06:21:20.926805+00:00",
       "stale": false,
       "games": [
         {
@@ -116982,7 +116982,7 @@
     },
     "San Diego State": {
       "espnId": "21",
-      "updatedAt": "2026-12-30T19:31:37.532133+00:00",
+      "updatedAt": "2026-12-31T06:21:11.520182+00:00",
       "stale": false,
       "games": [
         {
@@ -117409,7 +117409,7 @@
     },
     "San Francisco": {
       "espnId": "2539",
-      "updatedAt": "2026-12-30T19:31:44.196191+00:00",
+      "updatedAt": "2026-12-31T06:21:22.765403+00:00",
       "stale": false,
       "games": [
         {
@@ -117864,7 +117864,7 @@
     },
     "San Jos\u00e9 State": {
       "espnId": "23",
-      "updatedAt": "2026-12-30T19:31:45.381671+00:00",
+      "updatedAt": "2026-12-31T06:21:23.450220+00:00",
       "stale": false,
       "games": [
         {
@@ -118319,7 +118319,7 @@
     },
     "Santa Clara": {
       "espnId": "2541",
-      "updatedAt": "2026-12-30T19:31:41.525132+00:00",
+      "updatedAt": "2026-12-31T06:21:18.964922+00:00",
       "stale": false,
       "games": [
         {
@@ -118774,7 +118774,7 @@
     },
     "Seattle U": {
       "espnId": "2547",
-      "updatedAt": "2026-12-30T19:31:39.699945+00:00",
+      "updatedAt": "2026-12-31T06:21:16.850568+00:00",
       "stale": false,
       "games": [
         {
@@ -119215,7 +119215,7 @@
     },
     "Seton Hall": {
       "espnId": "2550",
-      "updatedAt": "2026-12-30T19:31:37.843959+00:00",
+      "updatedAt": "2026-12-31T06:21:13.815676+00:00",
       "stale": false,
       "games": [
         {
@@ -119422,11 +119422,11 @@
           "opponentEspnId": "305",
           "location": "away",
           "venue": "Wintrust Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 4:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "64",
+          "opponentScore": "73",
+          "result": "L"
         },
         {
           "id": "401920585",
@@ -119670,7 +119670,7 @@
     },
     "Siena": {
       "espnId": "2561",
-      "updatedAt": "2026-12-30T19:31:43.868297+00:00",
+      "updatedAt": "2026-12-31T06:21:22.630585+00:00",
       "stale": false,
       "games": [
         {
@@ -120125,7 +120125,7 @@
     },
     "South Alabama": {
       "espnId": "6",
-      "updatedAt": "2026-12-30T19:31:51.103736+00:00",
+      "updatedAt": "2026-12-31T06:21:32.580402+00:00",
       "stale": false,
       "games": [
         {
@@ -120566,7 +120566,7 @@
     },
     "South Carolina": {
       "espnId": "2579",
-      "updatedAt": "2026-12-30T19:31:38.633079+00:00",
+      "updatedAt": "2026-12-31T06:21:13.500447+00:00",
       "stale": false,
       "games": [
         {
@@ -121021,7 +121021,7 @@
     },
     "South Carolina State": {
       "espnId": "2569",
-      "updatedAt": "2026-12-30T19:31:55.475738+00:00",
+      "updatedAt": "2026-12-31T06:21:39.461494+00:00",
       "stale": false,
       "games": [
         {
@@ -121462,7 +121462,7 @@
     },
     "South Carolina Upstate": {
       "espnId": "2908",
-      "updatedAt": "2026-12-30T19:31:56.357854+00:00",
+      "updatedAt": "2026-12-31T06:21:39.890721+00:00",
       "stale": false,
       "games": [
         {
@@ -121931,7 +121931,7 @@
     },
     "South Dakota": {
       "espnId": "233",
-      "updatedAt": "2026-12-30T19:31:50.589923+00:00",
+      "updatedAt": "2026-12-31T06:21:32.857974+00:00",
       "stale": false,
       "games": [
         {
@@ -122386,7 +122386,7 @@
     },
     "South Dakota State": {
       "espnId": "2571",
-      "updatedAt": "2026-12-30T19:31:44.001486+00:00",
+      "updatedAt": "2026-12-31T06:21:24.744657+00:00",
       "stale": false,
       "games": [
         {
@@ -122827,7 +122827,7 @@
     },
     "South Florida": {
       "espnId": "58",
-      "updatedAt": "2026-12-30T19:31:42.209313+00:00",
+      "updatedAt": "2026-12-31T06:21:20.544895+00:00",
       "stale": false,
       "games": [
         {
@@ -123034,11 +123034,11 @@
           "opponentEspnId": "202",
           "location": "away",
           "venue": "Reynolds Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "88",
+          "opponentScore": "87",
+          "result": "W"
         },
         {
           "id": "401927641",
@@ -123282,7 +123282,7 @@
     },
     "Southeast Missouri State": {
       "espnId": "2546",
-      "updatedAt": "2026-12-30T19:31:52.984227+00:00",
+      "updatedAt": "2026-12-31T06:21:35.113133+00:00",
       "stale": false,
       "games": [
         {
@@ -123723,7 +123723,7 @@
     },
     "Southern": {
       "espnId": "2582",
-      "updatedAt": "2026-12-30T19:31:55.558988+00:00",
+      "updatedAt": "2026-12-31T06:21:38.414953+00:00",
       "stale": false,
       "games": [
         {
@@ -124178,7 +124178,7 @@
     },
     "Southern Illinois": {
       "espnId": "79",
-      "updatedAt": "2026-12-30T19:31:46.085686+00:00",
+      "updatedAt": "2026-12-31T06:21:26.549932+00:00",
       "stale": false,
       "games": [
         {
@@ -124633,7 +124633,7 @@
     },
     "Southern Indiana": {
       "espnId": "88",
-      "updatedAt": "2026-12-30T19:31:52.588369+00:00",
+      "updatedAt": "2026-12-31T06:21:34.883613+00:00",
       "stale": false,
       "games": [
         {
@@ -125074,7 +125074,7 @@
     },
     "Southern Miss": {
       "espnId": "2572",
-      "updatedAt": "2026-12-30T19:31:53.408653+00:00",
+      "updatedAt": "2026-12-31T06:21:35.588492+00:00",
       "stale": false,
       "games": [
         {
@@ -125529,7 +125529,7 @@
     },
     "Southern Utah": {
       "espnId": "253",
-      "updatedAt": "2026-12-30T19:31:55.793678+00:00",
+      "updatedAt": "2026-12-31T06:21:39.068329+00:00",
       "stale": false,
       "games": [
         {
@@ -125984,7 +125984,7 @@
     },
     "St. Bonaventure": {
       "espnId": "179",
-      "updatedAt": "2026-12-30T19:31:42.549551+00:00",
+      "updatedAt": "2026-12-31T06:21:21.015730+00:00",
       "stale": false,
       "games": [
         {
@@ -126191,11 +126191,11 @@
           "opponentEspnId": "2670",
           "location": "home",
           "venue": "Reilly Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "78",
+          "opponentScore": "64",
+          "result": "W"
         },
         {
           "id": "401927222",
@@ -126439,7 +126439,7 @@
     },
     "St. John's": {
       "espnId": "2599",
-      "updatedAt": "2026-12-30T19:31:35.922400+00:00",
+      "updatedAt": "2026-12-31T06:21:09.522057+00:00",
       "stale": false,
       "games": [
         {
@@ -126646,11 +126646,11 @@
           "opponentEspnId": "2507",
           "location": "away",
           "venue": "Amica Mutual Pavilion",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "58",
+          "opponentScore": "79",
+          "result": "L"
         },
         {
           "id": "401920587",
@@ -126894,7 +126894,7 @@
     },
     "St. Thomas": {
       "espnId": "2900",
-      "updatedAt": "2026-12-30T19:31:58.093772+00:00",
+      "updatedAt": "2026-12-31T06:21:42.677023+00:00",
       "stale": false,
       "games": [
         {
@@ -127355,7 +127355,7 @@
     },
     "Stanford": {
       "espnId": "24",
-      "updatedAt": "2026-12-30T19:31:41.621683+00:00",
+      "updatedAt": "2026-12-31T06:21:20.369639+00:00",
       "stale": false,
       "games": [
         {
@@ -127562,11 +127562,11 @@
           "opponentEspnId": "87",
           "location": "away",
           "venue": "Purcell Pavilion",
-          "status": "in-progress",
-          "statusLabel": "6:18 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "49",
+          "opponentScore": "60",
+          "result": "L"
         },
         {
           "id": "401918101",
@@ -127810,7 +127810,7 @@
     },
     "Stephen F. Austin": {
       "espnId": "2617",
-      "updatedAt": "2026-12-30T19:31:44.708979+00:00",
+      "updatedAt": "2026-12-31T06:21:25.047692+00:00",
       "stale": false,
       "games": [
         {
@@ -128265,7 +128265,7 @@
     },
     "Stetson": {
       "espnId": "56",
-      "updatedAt": "2026-12-30T19:31:54.584764+00:00",
+      "updatedAt": "2026-12-31T06:21:36.855770+00:00",
       "stale": false,
       "games": [
         {
@@ -128486,11 +128486,11 @@
           "opponentEspnId": "2031",
           "location": "away",
           "venue": "Jack Stephens Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final/OT",
+          "teamScore": "88",
+          "opponentScore": "90",
+          "result": "L"
         },
         {
           "id": "401922246",
@@ -128720,7 +128720,7 @@
     },
     "Stonehill": {
       "espnId": "284",
-      "updatedAt": "2026-12-30T19:31:50.514490+00:00",
+      "updatedAt": "2026-12-31T06:21:31.808732+00:00",
       "stale": false,
       "games": [
         {
@@ -129161,7 +129161,7 @@
     },
     "Stony Brook": {
       "espnId": "2619",
-      "updatedAt": "2026-12-30T19:31:42.684055+00:00",
+      "updatedAt": "2026-12-31T06:21:21.395021+00:00",
       "stale": false,
       "games": [
         {
@@ -129616,7 +129616,7 @@
     },
     "Syracuse": {
       "espnId": "183",
-      "updatedAt": "2026-12-30T19:31:35.957473+00:00",
+      "updatedAt": "2026-12-31T06:21:10.579585+00:00",
       "stale": false,
       "games": [
         {
@@ -130071,7 +130071,7 @@
     },
     "TCU": {
       "espnId": "2628",
-      "updatedAt": "2026-12-30T19:31:36.770424+00:00",
+      "updatedAt": "2026-12-31T06:21:11.217355+00:00",
       "stale": false,
       "games": [
         {
@@ -130526,7 +130526,7 @@
     },
     "Tarleton State": {
       "espnId": "2627",
-      "updatedAt": "2026-12-30T19:31:47.644366+00:00",
+      "updatedAt": "2026-12-31T06:21:27.809568+00:00",
       "stale": false,
       "games": [
         {
@@ -130981,7 +130981,7 @@
     },
     "Temple": {
       "espnId": "218",
-      "updatedAt": "2026-12-30T19:31:45.133791+00:00",
+      "updatedAt": "2026-12-31T06:21:25.166059+00:00",
       "stale": false,
       "games": [
         {
@@ -131188,11 +131188,11 @@
           "opponentEspnId": "242",
           "location": "away",
           "venue": "Tudor Fieldhouse",
-          "status": "in-progress",
-          "statusLabel": "7:04 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "59",
+          "opponentScore": "60",
+          "result": "L"
         },
         {
           "id": "401927638",
@@ -131436,7 +131436,7 @@
     },
     "Tennessee": {
       "espnId": "2633",
-      "updatedAt": "2026-12-30T19:31:38.596737+00:00",
+      "updatedAt": "2026-12-31T06:21:13.834074+00:00",
       "stale": false,
       "games": [
         {
@@ -131891,7 +131891,7 @@
     },
     "Tennessee State": {
       "espnId": "2634",
-      "updatedAt": "2026-12-30T19:31:43.200139+00:00",
+      "updatedAt": "2026-12-31T06:21:21.998952+00:00",
       "stale": false,
       "games": [
         {
@@ -132276,7 +132276,7 @@
     },
     "Tennessee Tech": {
       "espnId": "2635",
-      "updatedAt": "2026-12-30T19:31:39.082969+00:00",
+      "updatedAt": "2026-12-31T06:21:15.590448+00:00",
       "stale": false,
       "games": [
         {
@@ -132497,11 +132497,11 @@
           "opponentEspnId": "2747",
           "location": "away",
           "venue": "Jerry Richardson Indoor Stadium",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "81",
+          "opponentScore": "79",
+          "result": "W"
         },
         {
           "id": "401911841",
@@ -132731,7 +132731,7 @@
     },
     "Texas": {
       "espnId": "251",
-      "updatedAt": "2026-12-30T19:31:35.186378+00:00",
+      "updatedAt": "2026-12-31T06:21:08.233572+00:00",
       "stale": false,
       "games": [
         {
@@ -133186,7 +133186,7 @@
     },
     "Texas A&M": {
       "espnId": "245",
-      "updatedAt": "2026-12-30T19:31:36.127771+00:00",
+      "updatedAt": "2026-12-31T06:21:09.664015+00:00",
       "stale": false,
       "games": [
         {
@@ -133641,7 +133641,7 @@
     },
     "Texas A&M-Corpus Christi": {
       "espnId": "357",
-      "updatedAt": "2026-12-30T19:31:47.320169+00:00",
+      "updatedAt": "2026-12-31T06:21:27.314299+00:00",
       "stale": false,
       "games": [
         {
@@ -134096,7 +134096,7 @@
     },
     "Texas Southern": {
       "espnId": "2640",
-      "updatedAt": "2026-12-30T19:31:56.596346+00:00",
+      "updatedAt": "2026-12-31T06:21:39.668890+00:00",
       "stale": false,
       "games": [
         {
@@ -134537,7 +134537,7 @@
     },
     "Texas State": {
       "espnId": "326",
-      "updatedAt": "2026-12-30T19:31:37.757279+00:00",
+      "updatedAt": "2026-12-31T06:21:13.397803+00:00",
       "stale": false,
       "games": [
         {
@@ -134992,7 +134992,7 @@
     },
     "Texas Tech": {
       "espnId": "2641",
-      "updatedAt": "2026-12-30T19:31:36.357861+00:00",
+      "updatedAt": "2026-12-31T06:21:10.428106+00:00",
       "stale": false,
       "games": [
         {
@@ -135433,7 +135433,7 @@
     },
     "The Citadel": {
       "espnId": "2643",
-      "updatedAt": "2026-12-30T19:31:54.435101+00:00",
+      "updatedAt": "2026-12-31T06:21:36.858577+00:00",
       "stale": false,
       "games": [
         {
@@ -135640,11 +135640,11 @@
           "opponentEspnId": "2430",
           "location": "away",
           "venue": "Bodford Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "69",
+          "opponentScore": "77",
+          "result": "L"
         },
         {
           "id": "401911839",
@@ -135888,7 +135888,7 @@
     },
     "Toledo": {
       "espnId": "2649",
-      "updatedAt": "2026-12-30T19:31:47.920102+00:00",
+      "updatedAt": "2026-12-31T06:21:29.734142+00:00",
       "stale": false,
       "games": [
         {
@@ -136329,7 +136329,7 @@
     },
     "Towson": {
       "espnId": "119",
-      "updatedAt": "2026-12-30T19:31:44.584237+00:00",
+      "updatedAt": "2026-12-31T06:21:24.212814+00:00",
       "stale": false,
       "games": [
         {
@@ -136784,7 +136784,7 @@
     },
     "Troy": {
       "espnId": "2653",
-      "updatedAt": "2026-12-30T19:31:52.760547+00:00",
+      "updatedAt": "2026-12-31T06:21:34.814574+00:00",
       "stale": false,
       "games": [
         {
@@ -137211,7 +137211,7 @@
     },
     "Tulane": {
       "espnId": "2655",
-      "updatedAt": "2026-12-30T19:31:48.204011+00:00",
+      "updatedAt": "2026-12-31T06:21:28.720368+00:00",
       "stale": false,
       "games": [
         {
@@ -137418,11 +137418,11 @@
           "opponentEspnId": "5",
           "location": "away",
           "venue": "Bartow Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "81",
+          "opponentScore": "80",
+          "result": "W"
         },
         {
           "id": "401927642",
@@ -137666,7 +137666,7 @@
     },
     "Tulsa": {
       "espnId": "202",
-      "updatedAt": "2026-12-30T19:31:39.882137+00:00",
+      "updatedAt": "2026-12-31T06:21:17.113668+00:00",
       "stale": false,
       "games": [
         {
@@ -137873,11 +137873,11 @@
           "opponentEspnId": "58",
           "location": "home",
           "venue": "Reynolds Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "87",
+          "opponentScore": "88",
+          "result": "L"
         },
         {
           "id": "401927640",
@@ -138121,7 +138121,7 @@
     },
     "UAB": {
       "espnId": "5",
-      "updatedAt": "2026-12-30T19:31:49.856528+00:00",
+      "updatedAt": "2026-12-31T06:21:30.687998+00:00",
       "stale": false,
       "games": [
         {
@@ -138328,11 +138328,11 @@
           "opponentEspnId": "2655",
           "location": "home",
           "venue": "Bartow Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:30 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "80",
+          "opponentScore": "81",
+          "result": "L"
         },
         {
           "id": "401927637",
@@ -138576,7 +138576,7 @@
     },
     "UAlbany": {
       "espnId": "399",
-      "updatedAt": "2026-12-30T19:31:56.960086+00:00",
+      "updatedAt": "2026-12-31T06:21:40.721858+00:00",
       "stale": false,
       "games": [
         {
@@ -139031,7 +139031,7 @@
     },
     "UC Davis": {
       "espnId": "302",
-      "updatedAt": "2026-12-30T19:31:46.753597+00:00",
+      "updatedAt": "2026-12-31T06:21:26.845464+00:00",
       "stale": false,
       "games": [
         {
@@ -139486,7 +139486,7 @@
     },
     "UC Irvine": {
       "espnId": "300",
-      "updatedAt": "2026-12-30T19:31:42.034358+00:00",
+      "updatedAt": "2026-12-31T06:21:19.078930+00:00",
       "stale": false,
       "games": [
         {
@@ -139955,7 +139955,7 @@
     },
     "UC Riverside": {
       "espnId": "27",
-      "updatedAt": "2026-12-30T19:31:50.671094+00:00",
+      "updatedAt": "2026-12-31T06:21:31.990681+00:00",
       "stale": false,
       "games": [
         {
@@ -140410,7 +140410,7 @@
     },
     "UC San Diego": {
       "espnId": "28",
-      "updatedAt": "2026-12-30T19:31:51.623787+00:00",
+      "updatedAt": "2026-12-31T06:21:33.441773+00:00",
       "stale": false,
       "games": [
         {
@@ -140865,7 +140865,7 @@
     },
     "UC Santa Barbara": {
       "espnId": "2540",
-      "updatedAt": "2026-12-30T19:31:39.567936+00:00",
+      "updatedAt": "2026-12-31T06:21:16.512429+00:00",
       "stale": false,
       "games": [
         {
@@ -141320,7 +141320,7 @@
     },
     "UCF": {
       "espnId": "2116",
-      "updatedAt": "2026-12-30T19:31:40.849785+00:00",
+      "updatedAt": "2026-12-31T06:21:18.956641+00:00",
       "stale": false,
       "games": [
         {
@@ -141775,7 +141775,7 @@
     },
     "UCLA": {
       "espnId": "26",
-      "updatedAt": "2026-12-30T19:31:35.055177+00:00",
+      "updatedAt": "2026-12-31T06:21:07.713083+00:00",
       "stale": false,
       "games": [
         {
@@ -142230,7 +142230,7 @@
     },
     "UConn": {
       "espnId": "41",
-      "updatedAt": "2026-12-30T19:31:36.117774+00:00",
+      "updatedAt": "2026-12-31T06:21:10.125162+00:00",
       "stale": false,
       "games": [
         {
@@ -142685,7 +142685,7 @@
     },
     "UIC": {
       "espnId": "82",
-      "updatedAt": "2026-12-30T19:31:42.875133+00:00",
+      "updatedAt": "2026-12-31T06:21:23.215663+00:00",
       "stale": false,
       "games": [
         {
@@ -143140,7 +143140,7 @@
     },
     "UL Monroe": {
       "espnId": "2433",
-      "updatedAt": "2026-12-30T19:31:55.975528+00:00",
+      "updatedAt": "2026-12-31T06:21:38.975945+00:00",
       "stale": false,
       "games": [
         {
@@ -143581,7 +143581,7 @@
     },
     "UMBC": {
       "espnId": "2378",
-      "updatedAt": "2026-12-30T19:31:55.506433+00:00",
+      "updatedAt": "2026-12-31T06:21:40.064952+00:00",
       "stale": false,
       "games": [
         {
@@ -144036,7 +144036,7 @@
     },
     "UMass Lowell": {
       "espnId": "2349",
-      "updatedAt": "2026-12-30T19:31:47.427158+00:00",
+      "updatedAt": "2026-12-31T06:21:27.519564+00:00",
       "stale": false,
       "games": [
         {
@@ -144491,7 +144491,7 @@
     },
     "UNC Asheville": {
       "espnId": "2427",
-      "updatedAt": "2026-12-30T19:31:54.726544+00:00",
+      "updatedAt": "2026-12-31T06:21:37.181391+00:00",
       "stale": false,
       "games": [
         {
@@ -144946,7 +144946,7 @@
     },
     "UNC Greensboro": {
       "espnId": "2430",
-      "updatedAt": "2026-12-30T19:31:52.114319+00:00",
+      "updatedAt": "2026-12-31T06:21:34.254529+00:00",
       "stale": false,
       "games": [
         {
@@ -145167,11 +145167,11 @@
           "opponentEspnId": "2643",
           "location": "home",
           "venue": "Bodford Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "77",
+          "opponentScore": "69",
+          "result": "W"
         },
         {
           "id": "401911842",
@@ -145401,7 +145401,7 @@
     },
     "UNC Wilmington": {
       "espnId": "350",
-      "updatedAt": "2026-12-30T19:31:39.562477+00:00",
+      "updatedAt": "2026-12-31T06:21:16.749995+00:00",
       "stale": false,
       "games": [
         {
@@ -145870,7 +145870,7 @@
     },
     "UNLV": {
       "espnId": "2439",
-      "updatedAt": "2026-12-30T19:31:43.986785+00:00",
+      "updatedAt": "2026-12-31T06:21:22.256121+00:00",
       "stale": false,
       "games": [
         {
@@ -146339,7 +146339,7 @@
     },
     "USC": {
       "espnId": "30",
-      "updatedAt": "2026-12-30T19:31:35.654135+00:00",
+      "updatedAt": "2026-12-31T06:21:09.035033+00:00",
       "stale": false,
       "games": [
         {
@@ -146546,11 +146546,11 @@
           "opponentEspnId": "2509",
           "location": "away",
           "venue": "Mackey Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "76",
+          "opponentScore": "81",
+          "result": "L"
         },
         {
           "id": "401921782",
@@ -146794,7 +146794,7 @@
     },
     "UT Arlington": {
       "espnId": "250",
-      "updatedAt": "2026-12-30T19:31:49.894983+00:00",
+      "updatedAt": "2026-12-31T06:21:30.641964+00:00",
       "stale": false,
       "games": [
         {
@@ -147263,7 +147263,7 @@
     },
     "UT Martin": {
       "espnId": "2630",
-      "updatedAt": "2026-12-30T19:31:44.972126+00:00",
+      "updatedAt": "2026-12-31T06:21:24.104710+00:00",
       "stale": false,
       "games": [
         {
@@ -147498,11 +147498,11 @@
           "opponentEspnId": "2413",
           "location": "home",
           "venue": "Kathleen and Tom Elam Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 9:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "84",
+          "opponentScore": "67",
+          "result": "W"
         },
         {
           "id": "401911564",
@@ -147718,7 +147718,7 @@
     },
     "UT Rio Grande Valley": {
       "espnId": "292",
-      "updatedAt": "2026-12-30T19:31:48.084936+00:00",
+      "updatedAt": "2026-12-31T06:21:29.340880+00:00",
       "stale": false,
       "games": [
         {
@@ -148173,7 +148173,7 @@
     },
     "UTEP": {
       "espnId": "2638",
-      "updatedAt": "2026-12-30T19:31:44.328148+00:00",
+      "updatedAt": "2026-12-31T06:21:23.087027+00:00",
       "stale": false,
       "games": [
         {
@@ -148614,7 +148614,7 @@
     },
     "UTSA": {
       "espnId": "2636",
-      "updatedAt": "2026-12-30T19:31:52.222131+00:00",
+      "updatedAt": "2026-12-31T06:21:35.355725+00:00",
       "stale": false,
       "games": [
         {
@@ -149069,7 +149069,7 @@
     },
     "Utah": {
       "espnId": "254",
-      "updatedAt": "2026-12-30T19:31:49.156433+00:00",
+      "updatedAt": "2026-12-31T06:21:31.497801+00:00",
       "stale": false,
       "games": [
         {
@@ -149524,7 +149524,7 @@
     },
     "Utah State": {
       "espnId": "328",
-      "updatedAt": "2026-12-30T19:31:35.707421+00:00",
+      "updatedAt": "2026-12-31T06:21:08.898645+00:00",
       "stale": false,
       "games": [
         {
@@ -149979,7 +149979,7 @@
     },
     "Utah Tech": {
       "espnId": "3101",
-      "updatedAt": "2026-12-30T19:31:49.387570+00:00",
+      "updatedAt": "2026-12-31T06:21:29.895285+00:00",
       "stale": false,
       "games": [
         {
@@ -150180,14 +150180,14 @@
         },
         {
           "id": "401913427",
-          "date": "2027-01-01T02:00Z",
+          "date": "2027-01-01T01:00Z",
           "timeKnown": true,
           "opponent": "Idaho",
           "opponentEspnId": "70",
           "location": "away",
           "venue": "ICCU Arena",
           "status": "scheduled",
-          "statusLabel": "Thu, December 31st at 9:00 PM EST",
+          "statusLabel": "Thu, December 31st at 8:00 PM EST",
           "teamScore": null,
           "opponentScore": null,
           "result": null
@@ -150434,7 +150434,7 @@
     },
     "Utah Valley": {
       "espnId": "3084",
-      "updatedAt": "2026-12-30T19:31:46.801058+00:00",
+      "updatedAt": "2026-12-31T06:21:26.967033+00:00",
       "stale": false,
       "games": [
         {
@@ -150889,7 +150889,7 @@
     },
     "VCU": {
       "espnId": "2670",
-      "updatedAt": "2026-12-30T19:31:38.276772+00:00",
+      "updatedAt": "2026-12-31T06:21:15.061757+00:00",
       "stale": false,
       "games": [
         {
@@ -151082,11 +151082,11 @@
           "opponentEspnId": "179",
           "location": "away",
           "venue": "Reilly Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "64",
+          "opponentScore": "78",
+          "result": "L"
         },
         {
           "id": "401927217",
@@ -151330,7 +151330,7 @@
     },
     "VMI": {
       "espnId": "2678",
-      "updatedAt": "2026-12-30T19:31:48.507963+00:00",
+      "updatedAt": "2026-12-31T06:21:28.425922+00:00",
       "stale": false,
       "games": [
         {
@@ -151537,11 +151537,11 @@
           "opponentEspnId": "231",
           "location": "home",
           "venue": "Cameron Hall",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "78",
+          "opponentScore": "83",
+          "result": "L"
         },
         {
           "id": "401911843",
@@ -151785,7 +151785,7 @@
     },
     "Valparaiso": {
       "espnId": "2674",
-      "updatedAt": "2026-12-30T19:31:43.730188+00:00",
+      "updatedAt": "2026-12-31T06:21:23.995168+00:00",
       "stale": false,
       "games": [
         {
@@ -152226,7 +152226,7 @@
     },
     "Vanderbilt": {
       "espnId": "238",
-      "updatedAt": "2026-12-30T19:31:34.944854+00:00",
+      "updatedAt": "2026-12-31T06:21:07.867478+00:00",
       "stale": false,
       "games": [
         {
@@ -152681,7 +152681,7 @@
     },
     "Vermont": {
       "espnId": "261",
-      "updatedAt": "2026-12-30T19:31:52.399801+00:00",
+      "updatedAt": "2026-12-31T06:21:33.350103+00:00",
       "stale": false,
       "games": [
         {
@@ -153136,7 +153136,7 @@
     },
     "Villanova": {
       "espnId": "222",
-      "updatedAt": "2026-12-30T19:31:40.680468+00:00",
+      "updatedAt": "2026-12-31T06:21:18.558884+00:00",
       "stale": false,
       "games": [
         {
@@ -153591,7 +153591,7 @@
     },
     "Virginia": {
       "espnId": "258",
-      "updatedAt": "2026-12-30T19:31:35.530414+00:00",
+      "updatedAt": "2026-12-31T06:21:08.670042+00:00",
       "stale": false,
       "games": [
         {
@@ -154032,7 +154032,7 @@
     },
     "Virginia Tech": {
       "espnId": "259",
-      "updatedAt": "2026-12-30T19:31:37.427572+00:00",
+      "updatedAt": "2026-12-31T06:21:12.064650+00:00",
       "stale": false,
       "games": [
         {
@@ -154239,11 +154239,11 @@
           "opponentEspnId": "97",
           "location": "home",
           "venue": "Cassell Coliseum",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "80",
+          "opponentScore": "84",
+          "result": "L"
         },
         {
           "id": "401918106",
@@ -154487,7 +154487,7 @@
     },
     "Wagner": {
       "espnId": "2681",
-      "updatedAt": "2026-12-30T19:31:54.137306+00:00",
+      "updatedAt": "2026-12-31T06:21:36.336383+00:00",
       "stale": false,
       "games": [
         {
@@ -154900,7 +154900,7 @@
     },
     "Wake Forest": {
       "espnId": "154",
-      "updatedAt": "2026-12-30T19:31:38.007377+00:00",
+      "updatedAt": "2026-12-31T06:21:13.991965+00:00",
       "stale": false,
       "games": [
         {
@@ -155355,7 +155355,7 @@
     },
     "Washington": {
       "espnId": "264",
-      "updatedAt": "2026-12-30T19:31:43.011185+00:00",
+      "updatedAt": "2026-12-31T06:21:21.675346+00:00",
       "stale": false,
       "games": [
         {
@@ -155810,7 +155810,7 @@
     },
     "Washington State": {
       "espnId": "265",
-      "updatedAt": "2026-12-30T19:31:49.915751+00:00",
+      "updatedAt": "2026-12-31T06:21:30.493387+00:00",
       "stale": false,
       "games": [
         {
@@ -156265,7 +156265,7 @@
     },
     "Weber State": {
       "espnId": "2692",
-      "updatedAt": "2026-12-30T19:31:55.657083+00:00",
+      "updatedAt": "2026-12-31T06:21:38.853266+00:00",
       "stale": false,
       "games": [
         {
@@ -156706,7 +156706,7 @@
     },
     "West Florida": {
       "espnId": "2697",
-      "updatedAt": "2026-12-30T19:31:55.295970+00:00",
+      "updatedAt": "2026-12-31T06:21:38.023697+00:00",
       "stale": false,
       "games": [
         {
@@ -157161,7 +157161,7 @@
     },
     "West Georgia": {
       "espnId": "2698",
-      "updatedAt": "2026-12-30T19:31:53.623916+00:00",
+      "updatedAt": "2026-12-31T06:21:35.492448+00:00",
       "stale": false,
       "games": [
         {
@@ -157616,7 +157616,7 @@
     },
     "West Virginia": {
       "espnId": "277",
-      "updatedAt": "2026-12-30T19:31:35.361376+00:00",
+      "updatedAt": "2026-12-31T06:21:08.455886+00:00",
       "stale": false,
       "games": [
         {
@@ -158071,7 +158071,7 @@
     },
     "Western Carolina": {
       "espnId": "2717",
-      "updatedAt": "2026-12-30T19:31:46.481576+00:00",
+      "updatedAt": "2026-12-31T06:21:26.853428+00:00",
       "stale": false,
       "games": [
         {
@@ -158278,11 +158278,11 @@
           "opponentEspnId": "236",
           "location": "home",
           "venue": "Ramsey Center",
-          "status": "in-progress",
-          "statusLabel": "7:49 - 2nd Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "73",
+          "opponentScore": "72",
+          "result": "W"
         },
         {
           "id": "401911843",
@@ -158512,7 +158512,7 @@
     },
     "Western Illinois": {
       "espnId": "2710",
-      "updatedAt": "2026-12-30T19:31:55.243813+00:00",
+      "updatedAt": "2026-12-31T06:21:37.721663+00:00",
       "stale": false,
       "games": [
         {
@@ -158733,11 +158733,11 @@
           "opponentEspnId": "510",
           "location": "home",
           "venue": "Western Hall",
-          "status": "in-progress",
-          "statusLabel": "6:40 - 1st Half",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "104",
+          "opponentScore": "76",
+          "result": "W"
         },
         {
           "id": "401911689",
@@ -158953,7 +158953,7 @@
     },
     "Western Kentucky": {
       "espnId": "98",
-      "updatedAt": "2026-12-30T19:31:41.146288+00:00",
+      "updatedAt": "2026-12-31T06:21:19.745197+00:00",
       "stale": false,
       "games": [
         {
@@ -159408,7 +159408,7 @@
     },
     "Western Michigan": {
       "espnId": "2711",
-      "updatedAt": "2026-12-30T19:31:42.496888+00:00",
+      "updatedAt": "2026-12-31T06:21:21.350486+00:00",
       "stale": false,
       "games": [
         {
@@ -159849,7 +159849,7 @@
     },
     "Wichita State": {
       "espnId": "2724",
-      "updatedAt": "2026-12-30T19:31:38.721017+00:00",
+      "updatedAt": "2026-12-31T06:21:15.354139+00:00",
       "stale": false,
       "games": [
         {
@@ -160304,7 +160304,7 @@
     },
     "William & Mary": {
       "espnId": "2729",
-      "updatedAt": "2026-12-30T19:31:44.105394+00:00",
+      "updatedAt": "2026-12-31T06:21:23.161666+00:00",
       "stale": false,
       "games": [
         {
@@ -160759,7 +160759,7 @@
     },
     "Winthrop": {
       "espnId": "2737",
-      "updatedAt": "2026-12-30T19:31:54.571779+00:00",
+      "updatedAt": "2026-12-31T06:21:37.197312+00:00",
       "stale": false,
       "games": [
         {
@@ -161214,7 +161214,7 @@
     },
     "Wisconsin": {
       "espnId": "275",
-      "updatedAt": "2026-12-30T19:31:40.845950+00:00",
+      "updatedAt": "2026-12-31T06:21:18.951775+00:00",
       "stale": false,
       "games": [
         {
@@ -161407,11 +161407,11 @@
           "opponentEspnId": "36",
           "location": "home",
           "venue": "Kohl Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "69",
+          "opponentScore": "61",
+          "result": "W"
         },
         {
           "id": "401921836",
@@ -161669,7 +161669,7 @@
     },
     "Wofford": {
       "espnId": "2747",
-      "updatedAt": "2026-12-30T19:31:51.930365+00:00",
+      "updatedAt": "2026-12-31T06:21:34.004548+00:00",
       "stale": false,
       "games": [
         {
@@ -161890,11 +161890,11 @@
           "opponentEspnId": "2635",
           "location": "home",
           "venue": "Jerry Richardson Indoor Stadium",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "79",
+          "opponentScore": "81",
+          "result": "L"
         },
         {
           "id": "401911842",
@@ -162124,7 +162124,7 @@
     },
     "Wright State": {
       "espnId": "2750",
-      "updatedAt": "2026-12-30T19:31:42.246198+00:00",
+      "updatedAt": "2026-12-31T06:21:20.796562+00:00",
       "stale": false,
       "games": [
         {
@@ -162331,11 +162331,11 @@
           "opponentEspnId": "325",
           "location": "away",
           "venue": "Wolstein Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 7:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "100",
+          "opponentScore": "66",
+          "result": "W"
         },
         {
           "id": "401919223",
@@ -162579,7 +162579,7 @@
     },
     "Wyoming": {
       "espnId": "2751",
-      "updatedAt": "2026-12-30T19:31:41.155453+00:00",
+      "updatedAt": "2026-12-31T06:21:19.249957+00:00",
       "stale": false,
       "games": [
         {
@@ -163034,7 +163034,7 @@
     },
     "Xavier": {
       "espnId": "2752",
-      "updatedAt": "2026-12-30T19:31:38.442280+00:00",
+      "updatedAt": "2026-12-31T06:21:14.296065+00:00",
       "stale": false,
       "games": [
         {
@@ -163241,11 +163241,11 @@
           "opponentEspnId": "46",
           "location": "away",
           "venue": "Capital One Arena",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 8:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "83",
+          "opponentScore": "85",
+          "result": "L"
         },
         {
           "id": "401920585",
@@ -163489,7 +163489,7 @@
     },
     "Yale": {
       "espnId": "43",
-      "updatedAt": "2026-12-30T19:31:46.232571+00:00",
+      "updatedAt": "2026-12-31T06:21:28.012885+00:00",
       "stale": false,
       "games": [
         {
@@ -163902,7 +163902,7 @@
     },
     "Youngstown State": {
       "espnId": "2754",
-      "updatedAt": "2026-12-30T19:31:47.118600+00:00",
+      "updatedAt": "2026-12-31T06:21:27.249178+00:00",
       "stale": false,
       "games": [
         {
@@ -164109,11 +164109,11 @@
           "opponentEspnId": "2459",
           "location": "home",
           "venue": "Zidian Family Arena at Beeghly Center",
-          "status": "scheduled",
-          "statusLabel": "Wed, December 30th at 6:00 PM EST",
-          "teamScore": null,
-          "opponentScore": null,
-          "result": null
+          "status": "final",
+          "statusLabel": "Final",
+          "teamScore": "74",
+          "opponentScore": "77",
+          "result": "L"
         },
         {
           "id": "401919225",
